@@ -246,7 +246,7 @@
   .cands{display:grid;grid-template-columns:1fr;gap:8px}
   .cand{position:relative;display:grid;grid-template-columns:34px 1fr;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 12px;box-shadow:var(--sh)}
   .cand .cic{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;font-size:16px;background:var(--bg2);border:1px solid #EDE6D7}
-  .cand h4{margin:0;font-size:12.5px;font-weight:750;letter-spacing:-.03em;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+  .cand h4{margin:0;padding-right:44px;font-size:12.5px;font-weight:750;letter-spacing:-.03em;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
   .cand h4 .ty{font-size:9px;font-weight:700;color:#6B6357;background:#F3F0E8;border:1px solid #E5DDCB;padding:1px 6px;border-radius:5px}
   .cand .met{margin:3px 0 0;font-size:10.5px;color:var(--dim);line-height:1.55}
   .cand .met b{color:var(--ink);font-weight:650}
@@ -577,7 +577,7 @@
           <h3>국립중앙박물관 <span class="badge">본관</span></h3>
           <p class="addr">서울 용산구 서빙고로 137 · 02-2077-9000</p>
           <div class="facts">
-            <div class="fact"><div class="k">관람시간 (일)</div><div class="v">09:30 – 17:30<small> 입장마감 17:00</small></div></div>
+            <div class="fact wide"><div class="k">관람시간 (일)</div><div class="v">09:30 – 17:30 <small>· 입장 마감 17:00 · 12/7(월)은 정기휴실</small></div></div>
             <div class="fact"><div class="k">관람료</div><div class="v">무료<small> 유료 기획전 제외</small></div></div>
             <div class="fact"><div class="k">주차</div><div class="v">지하1층 522대<small> 옥외 149대</small></div></div>
             <div class="fact wide"><div class="k">주차요금 (승용차)</div><div class="v">60분 1,000원 · 이후 10분당 500원 · 1일 최대 30,000원 <small>— 환경친화차 50% 감면 자동 적용</small></div></div>
@@ -616,7 +616,7 @@
           <div class="cic">🍲</div>
           <div>
             <h4>서리재 <span class="ty">한식</span></h4>
-            <p class="met"><b>테이스트파크 서관 7층</b> · 11:00–22:00(라스트오더 20:40)<br>따뜻한 한상·직화구이. 부모님과 와도 편한 쪽.</p>
+            <p class="met"><b>테이스트파크 서관 7층</b> · 11:00–22:00(라스트오더 20:40)<br>따뜻한 한상·직화구이. 가족이 앉기 편한 쪽.</p>
             <a class="lnk" href="https://map.naver.com/p/search/%EC%84%9C%EB%A6%AC%EC%9E%AC%20%EC%9A%A9%EC%82%B0%EC%95%84%EC%9D%B4%ED%8C%8C%ED%81%AC%EB%AA%B0" target="_blank" rel="noopener">지도에서 보기 ›</a>
           </div>
           <span class="pick">미정</span>
@@ -871,7 +871,7 @@
       var lo = Math.round(d.daily.temperature_2m_min[0]);
       var pop = d.daily.precipitation_probability_max ? d.daily.precipitation_probability_max[0] : null;
       $('#wx .wxi').textContent = w[1];
-      $('#wxdesc').textContent = '서울 · ' + w[0] + ' · 최저 ' + lo + '° / 최고 ' + hi + '°' + (pop >= 60 ? ' · 우산 챙기기' : '');
+      $('#wxdesc').textContent = '서울 · ' + w[0] + (pop >= 60 ? ' · 우산 챙기기' : '');
       $('#wxtemp').textContent = lo + '° ~ ' + hi + '°';
       $('#wxpop').textContent = (pop === null || pop === undefined) ? '강수 —' : '강수 ' + pop + '%';
     }).catch(function(){ if(!done){ done = true; clearTimeout(timer); } fallback(); });
@@ -946,12 +946,17 @@
       el.setAttribute('aria-pressed', on ? 'true' : 'false');
       var box = el.querySelector('.box'); if(box) box.textContent = on ? '✓' : '';
     });
+    $$('#chkGroups .cgroup h3').forEach(function(h){
+      var gi = parseInt(h.getAttribute('data-gi'), 10);
+      var g = CHK[gi]; if(!g) return;
+      var c = g.items.filter(function(it){ return !!chkState[it.id]; }).length;
+      var cnt = h.querySelector('.cnt'); if(cnt) cnt.textContent = c + '/' + g.items.length;
+    });
   }
   function renderChk(){
     var html = '';
-    CHK.forEach(function(g){
-      var cnt = g.items.filter(function(it){ return !!chkState[it.id]; }).length;
-      html += '<div class="cgroup"><h3>' + esc(g.g) + ' <span class="cnt">' + cnt + '/' + g.items.length + '</span></h3>';
+    CHK.forEach(function(g, gi){
+      html += '<div class="cgroup"><h3 data-gi="' + gi + '">' + esc(g.g) + ' <span class="cnt">0/' + g.items.length + '</span></h3>';
       g.items.forEach(function(it){
         html += '<button type="button" class="ck' + (it.warn ? ' warnt' : '') + '" data-chk="' + esc(it.id) + '" aria-pressed="false">'
           + '<span class="box"></span>'
@@ -966,7 +971,7 @@
         var id = el.getAttribute('data-chk');
         if(chkState[id]) delete chkState[id]; else chkState[id] = 1;
         store(CHK_KEY, JSON.stringify(chkState));
-        renderChk(); paintChk();
+        paintChk();
       });
     });
     paintChk();
