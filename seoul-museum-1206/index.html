@@ -46,8 +46,12 @@
   /* ══════ HERO ══════ */
   .hero{
     position:relative;overflow:hidden;color:#fff;
-    background:linear-gradient(133deg,#131B36 0%,#1E2B55 34%,#2F4180 66%,#4A5E9C 100%);
+    background:#141D3B url("images/museum.jpg") center 46%/cover no-repeat;
     border-bottom:1px solid rgba(255,255,255,.14);
+  }
+  .hero:before{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(118deg,rgba(8,13,32,.94) 0%,rgba(14,23,52,.86) 42%,rgba(24,38,78,.62) 78%,rgba(30,46,92,.45) 100%);
   }
   .hero:after{ /* 눈발 */
     content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
@@ -61,9 +65,8 @@
       radial-gradient(1.3px 1.3px at 35% 84%,rgba(255,255,255,.45) 50%,transparent 51%),
       radial-gradient(1.2px 1.2px at 71% 78%,rgba(255,255,255,.5) 50%,transparent 51%);
   }
-  .hero-art{position:absolute;inset:0;pointer-events:none}
-  .hero-art svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto;display:block}
-  .hero-in{position:relative;z-index:2;padding:calc(env(safe-area-inset-top) + 26px) 116px 18px 20px;max-width:760px;margin:0 auto}
+  .hero-art{display:none}
+  .hero-in{position:relative;z-index:2;padding:calc(env(safe-area-inset-top) + 30px) 116px 20px 20px;max-width:760px;margin:0 auto}
   .kicker{display:flex;align-items:center;gap:7px;font-size:9px;letter-spacing:.15em;color:rgba(255,255,255,.72);font-weight:650;text-transform:uppercase;white-space:nowrap;overflow:hidden}
   .kicker .en{color:#EBCB8B;font-weight:800;letter-spacing:.18em}
   .kicker .bar{flex:none;width:20px;height:1px;background:rgba(255,255,255,.35)}
@@ -151,7 +154,7 @@
   .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:9px 10px;box-shadow:var(--sh)}
   .stat .k{font-size:9px;font-weight:700;letter-spacing:.05em;color:var(--dim2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .stat .v{font-size:14.5px;font-weight:800;letter-spacing:-.04em;margin-top:2px}
-  .stat .v small{font-size:10px;font-weight:650;color:var(--dim);letter-spacing:0;margin-left:1px}
+  .stat .v small{display:block;font-size:10px;font-weight:650;color:var(--dim);letter-spacing:0;margin-top:1px}
 
   /* ══════ WEATHER ══════ */
   .wx{margin-top:9px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;box-shadow:var(--sh);display:flex;align-items:center;gap:10px}
@@ -300,7 +303,7 @@
   /* ══════ DESKTOP ══════ */
   @media(min-width:720px){
     main{padding:22px 20px 40px}
-    .hero-in{padding-right:150px}
+    .hero-in{padding-top:calc(env(safe-area-inset-top) + 38px);padding-bottom:26px}
     h1{font-size:34px}
     .dday{right:26px;top:calc(env(safe-area-inset-top) + 28px);padding:9px 14px}
     .dday b{font-size:23px}
@@ -343,52 +346,6 @@
 <div id="app">
 
   <header class="hero">
-    <div class="hero-art" aria-hidden="true">
-      <svg viewBox="0 0 800 250" preserveAspectRatio="xMidYMax slice">
-        <g opacity=".5">
-          <circle cx="672" cy="74" r="46" fill="rgba(255,255,255,.06)"/>
-          <circle cx="672" cy="74" r="46" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="1"/>
-        </g>
-        <g stroke="rgba(255,255,255,.42)" fill="none" stroke-width="1.15" stroke-linecap="round">
-          <!-- 지면 -->
-          <path d="M0 232 H800"/>
-          <!-- 박물관 본관 -->
-          <path d="M170 232 V152 H648 V232"/>
-          <path d="M160 152 H658"/>
-          <path d="M170 166 H648" opacity=".5"/>
-          <!-- 기둥 -->
-          <g opacity=".34">
-            <path d="M188 166 V232 M212 166 V232 M236 166 V232 M260 166 V232 M284 166 V232"/>
-            <path d="M532 166 V232 M556 166 V232 M580 166 V232 M604 166 V232 M628 166 V232"/>
-          </g>
-          <!-- 중앙 유리 홀 -->
-          <path d="M352 152 V120 H466 V152"/>
-          <path d="M344 120 H474"/>
-          <path d="M352 132 H466" opacity=".45"/>
-          <g opacity=".4">
-            <path d="M368 120 V152 M386 120 V152 M404 120 V152 M422 120 V152 M440 120 V152"/>
-          </g>
-          <!-- 입구 -->
-          <path d="M392 232 V196 H428 V232" opacity=".7"/>
-        </g>
-        <!-- 경천사지 십층석탑 실루엣 -->
-        <g stroke="rgba(255,255,255,.5)" fill="none" stroke-width="1.1" stroke-linejoin="round">
-          <path d="M96 232 V206 H134 V232"/>
-          <path d="M100 206 V196 H130 V206"/>
-          <path d="M103 196 V186 H127 V186"/>
-          <path d="M106 186 V177 H124 V177"/>
-          <path d="M109 177 V168 H121 V168"/>
-          <path d="M112 168 V159 H118 V159"/>
-          <path d="M115 159 V150 M115 145 V141"/>
-          <path d="M92 232 H138" opacity=".6"/>
-        </g>
-        <!-- 겨울 나무 -->
-        <g stroke="rgba(255,255,255,.32)" fill="none" stroke-width="1" stroke-linecap="round">
-          <path d="M718 232 V196 M718 208 L704 194 M718 214 L733 200 M718 222 L706 214"/>
-          <path d="M756 232 V204 M756 214 L745 204 M756 220 L768 209"/>
-        </g>
-      </svg>
-    </div>
     <div class="hero-in">
       <div class="kicker"><span class="en">SEOUL · DAY TRIP</span><span class="bar"></span>국립중앙박물관 · 용산</div>
       <h1>국중박 · 용산 하루<small>3인</small></h1>
@@ -914,7 +871,7 @@
       var lo = Math.round(d.daily.temperature_2m_min[0]);
       var pop = d.daily.precipitation_probability_max ? d.daily.precipitation_probability_max[0] : null;
       $('#wx .wxi').textContent = w[1];
-      $('#wxdesc').textContent = '서울 · ' + w[0] + ' · 최저 ' + lo + '° / 최고 ' + hi + '°';
+      $('#wxdesc').textContent = '서울 · ' + w[0] + ' · 최저 ' + lo + '° / 최고 ' + hi + '°' + (pop >= 60 ? ' · 우산 챙기기' : '');
       $('#wxtemp').textContent = lo + '° ~ ' + hi + '°';
       $('#wxpop').textContent = (pop === null || pop === undefined) ? '강수 —' : '강수 ' + pop + '%';
     }).catch(function(){ if(!done){ done = true; clearTimeout(timer); } fallback(); });
@@ -948,6 +905,7 @@
       { id:'resv', t:'예약번호 300000060237 확인', s:'국중박 마이페이지 예약현황 캡처해 두기' },
       { id:'car',  t:'아이오닉6 충전·타이어 확인', s:'겨울 주행이라 충전은 여유 있게' },
       { id:'road', t:'출발 전 도로·날씨 확인', s:'07:15 출발, 2시간 15분 예상' },
+      { id:'umb', t:'우산 (비 예보 시)', s:'예보 강수 60% 이상이면 챙기기' },
       { id:'dinner', t:'저녁 메뉴 정하기', s:'서리재 · 호우섬 · 크리스탈제이드 · 토끼정 · 아웃백 중' }
     ]},
     { g:'박물관', items:[
