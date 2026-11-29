@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1C2749">
+<meta name="robots" content="noindex,nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="국중박 12/6">
+<title>국중박 · 용산 하루 · 12.06</title>
+<meta name="description" content="2026년 12월 6일(일) 국립중앙박물관·용산 아이파크몰 가족 나들이 대시보드 — 시간별 동선·예약·장소·준비">
+<meta property="og:title" content="국중박 · 용산 하루 · 12.06">
+<meta property="og:description" content="이상우 · 장경화 · 이시윤 3인 — 스마트 큐레이터 '박물관 명품 산책' 10:30 확정">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+<style>
+  :root{
+    --bg:#F7F4ED; --bg2:#F1ECE1; --paper:#FFFFFF; --card:rgba(255,255,255,.93);
+    --line:#E7E0D1; --line2:#D3C9B6; --dash:#DED5C3;
+    --ink:#1B1915; --dim:#6A6358; --dim2:#8B8275;
+    --indigo:#243264; --indigo2:#3A4E8F; --indigo3:#5B6FA6;
+    --gold:#9B7628; --gold2:#C49A46; --plum:#7B3F5C; --jade:#3C6B59; --clay:#B4553A;
+    --sh:0 1px 2px rgba(40,32,18,.05), 0 14px 30px -22px rgba(40,32,18,.38);
+    --sh2:0 2px 6px rgba(40,32,18,.06), 0 22px 46px -26px rgba(40,32,18,.42);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;color:var(--ink);
+    background:
+      radial-gradient(1000px 620px at 4% -12%, #F3EDE0 0%, rgba(243,237,224,0) 60%),
+      radial-gradient(900px 520px at 98% 2%, #EDF0F7 0%, rgba(237,240,247,0) 58%),
+      linear-gradient(178deg,#F8F5EE 0%,#F6F2E9 48%,#F3EFE5 100%);
+    background-attachment:fixed;
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    font-size:14px;line-height:1.55;-webkit-font-smoothing:antialiased;
+    padding-bottom:calc(84px + env(safe-area-inset-bottom));overflow-x:hidden;
+  }
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}
+  button{font-family:inherit;color:inherit;cursor:pointer}
+  a{color:inherit}
+  #app{position:relative;z-index:1}
+
+  /* ══════ HERO ══════ */
+  .hero{
+    position:relative;overflow:hidden;color:#fff;
+    background:linear-gradient(133deg,#131B36 0%,#1E2B55 34%,#2F4180 66%,#4A5E9C 100%);
+    border-bottom:1px solid rgba(255,255,255,.14);
+  }
+  .hero:after{ /* 눈발 */
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+    background-image:
+      radial-gradient(1.4px 1.4px at 12% 24%,rgba(255,255,255,.85) 50%,transparent 51%),
+      radial-gradient(1.2px 1.2px at 27% 62%,rgba(255,255,255,.7) 50%,transparent 51%),
+      radial-gradient(1.6px 1.6px at 44% 18%,rgba(255,255,255,.6) 50%,transparent 51%),
+      radial-gradient(1.1px 1.1px at 63% 48%,rgba(255,255,255,.75) 50%,transparent 51%),
+      radial-gradient(1.5px 1.5px at 78% 22%,rgba(255,255,255,.65) 50%,transparent 51%),
+      radial-gradient(1.2px 1.2px at 88% 58%,rgba(255,255,255,.6) 50%,transparent 51%),
+      radial-gradient(1.3px 1.3px at 35% 84%,rgba(255,255,255,.45) 50%,transparent 51%),
+      radial-gradient(1.2px 1.2px at 71% 78%,rgba(255,255,255,.5) 50%,transparent 51%);
+  }
+  .hero-art{position:absolute;inset:0;pointer-events:none}
+  .hero-art svg{position:absolute;left:0;right:0;bottom:0;width:100%;height:auto;display:block}
+  .hero-in{position:relative;z-index:2;padding:calc(env(safe-area-inset-top) + 26px) 116px 18px 20px;max-width:760px;margin:0 auto}
+  .kicker{display:flex;align-items:center;gap:7px;font-size:9px;letter-spacing:.15em;color:rgba(255,255,255,.72);font-weight:650;text-transform:uppercase;white-space:nowrap;overflow:hidden}
+  .kicker .en{color:#EBCB8B;font-weight:800;letter-spacing:.18em}
+  .kicker .bar{flex:none;width:20px;height:1px;background:rgba(255,255,255,.35)}
+  h1{margin:10px 0 0;font-size:28px;line-height:1.15;letter-spacing:-.045em;font-weight:800;text-shadow:0 1px 16px rgba(4,10,26,.35)}
+  h1 small{display:inline-block;font-size:10px;font-weight:750;letter-spacing:0;color:#fff;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);padding:2px 8px;border-radius:999px;margin-left:7px;transform:translateY(-5px);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);vertical-align:middle}
+  .dates{margin:8px 0 0;font-size:11.5px;color:rgba(255,255,255,.8);line-height:1.6;letter-spacing:-.01em}
+  .dates b{color:#fff;font-weight:650}
+  .dday{
+    position:absolute;right:18px;top:calc(env(safe-area-inset-top) + 24px);text-align:right;
+    background:rgba(9,16,38,.42);border:1px solid rgba(255,255,255,.26);border-radius:15px;
+    padding:8px 11px;min-width:66px;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+    box-shadow:0 12px 26px -14px rgba(4,10,26,.65),inset 0 1px 0 rgba(255,255,255,.15);
+  }
+  .dday b{display:block;font-size:20px;font-weight:800;letter-spacing:-.04em;color:#fff;line-height:1.05;font-variant-numeric:tabular-nums}
+  .dday span{display:block;font-size:9px;color:rgba(255,255,255,.72);margin-top:3px;letter-spacing:-.01em}
+  .hero-chips{position:relative;z-index:2;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:0 16px 14px;max-width:760px;margin:0 auto}
+  .hero-chips::-webkit-scrollbar{display:none}
+  .hchip{flex:0 0 auto;display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.24);background:rgba(9,16,38,.32);font-size:11px;font-weight:600;color:#fff;white-space:nowrap;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+  .hchip b{color:#F1D49B;font-weight:750}
+
+  /* ══════ NAV ══════ */
+  nav{
+    position:fixed;left:0;right:0;bottom:0;z-index:40;display:block;
+    background:rgba(255,255,255,.9);backdrop-filter:blur(22px) saturate(170%);-webkit-backdrop-filter:blur(22px) saturate(170%);
+    border-top:1px solid rgba(36,50,100,.12);box-shadow:0 -10px 28px -24px rgba(30,40,70,.55);
+    padding:7px 8px calc(7px + env(safe-area-inset-bottom));
+  }
+  nav .nin{max-width:420px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);width:100%}
+  nav button{background:none;border:0;color:#8A8578;font-size:10.5px;font-weight:650;display:flex;flex-direction:column;align-items:center;gap:4px;padding:5px 0 3px;letter-spacing:-.02em}
+  nav button .ic{font-size:17px;line-height:1;filter:grayscale(.5) opacity(.75);transition:.15s}
+  nav button.on{color:var(--indigo)}
+  nav button.on .ic{filter:none;transform:translateY(-1px)}
+
+  /* ══════ SHELL ══════ */
+  main{padding:16px 14px 34px;max-width:760px;margin:0 auto}
+  .tab{display:none}
+  .tab.on{display:block;animation:fade .22s ease}
+  @keyframes fade{from{opacity:.35;transform:translateY(5px)}to{opacity:1;transform:none}}
+  .sec{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:24px 2px 10px}
+  .sec:first-child{margin-top:2px}
+  .sec h2{display:flex;align-items:center;gap:7px;margin:0;font-size:13.5px;font-weight:760;letter-spacing:-.03em}
+  .sec h2:before{content:"";flex:none;width:3px;height:13px;border-radius:2px;background:linear-gradient(180deg,var(--indigo2),var(--gold))}
+  .sec span{font-size:10.5px;color:var(--dim2)}
+  .footnote{font-size:10.5px;color:var(--dim2);line-height:1.7;margin:16px 2px 0}
+  .footnote b{color:var(--dim);font-weight:650}
+
+  /* ══════ TICKET ══════ */
+  .ticket{
+    position:relative;display:grid;grid-template-columns:1fr;background:var(--paper);
+    border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:var(--sh2);
+  }
+  .ticket:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:linear-gradient(180deg,var(--indigo),var(--indigo2) 55%,var(--gold))}
+  .tk-main{padding:16px 16px 14px 19px}
+  .tk-top{display:flex;align-items:center;gap:7px;margin-bottom:9px}
+  .tk-badge{display:inline-flex;align-items:center;gap:4px;font-size:9.5px;font-weight:800;letter-spacing:.04em;color:#1E5E48;background:#E6F4EC;border:1px solid #C4E4D4;padding:3px 8px;border-radius:999px}
+  .tk-free{font-size:9.5px;font-weight:700;color:var(--dim);background:var(--bg2);border:1px solid var(--line);padding:3px 8px;border-radius:999px}
+  .tk-title{margin:0;font-size:19px;line-height:1.28;font-weight:800;letter-spacing:-.04em}
+  .tk-title em{font-style:normal;color:var(--indigo)}
+  .tk-time{display:flex;align-items:baseline;gap:7px;margin:10px 0 2px;font-variant-numeric:tabular-nums}
+  .tk-time b{font-size:25px;font-weight:800;letter-spacing:-.05em;color:var(--ink)}
+  .tk-time i{font-style:normal;font-size:13px;color:var(--dim2);font-weight:600}
+  .tk-time .dash{width:12px;height:1px;background:var(--line2);transform:translateY(-6px)}
+  .tk-time span.dur{font-size:10.5px;font-weight:700;color:var(--gold);background:#FBF3E1;border:1px solid #EFE0BF;padding:2px 7px;border-radius:999px}
+  .tk-rows{margin:11px 0 0;display:grid;gap:7px}
+  .tkr{display:grid;grid-template-columns:58px 1fr;gap:8px;font-size:11.5px;align-items:start}
+  .tkr .k{color:var(--dim2);font-size:10.5px;font-weight:650;padding-top:1px}
+  .tkr .v{color:var(--ink);line-height:1.45}
+  .tkr .v b{font-weight:700}
+  .tkr .v small{display:block;font-size:10.5px;color:var(--dim);margin-top:1px}
+  .tk-stub{
+    position:relative;border-top:1.5px dashed var(--dash);background:linear-gradient(180deg,#FBFAF6,#F7F5EE);
+    padding:11px 16px 13px 19px;display:flex;align-items:center;justify-content:space-between;gap:10px;
+  }
+  .tk-stub:before,.tk-stub:after{content:"";position:absolute;top:-8px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:1px solid var(--line)}
+  .tk-stub:before{left:-8px}
+  .tk-stub:after{right:-8px}
+  .tk-lbl{font-size:9px;font-weight:750;letter-spacing:.12em;color:var(--dim2);text-transform:uppercase}
+  .tk-no{font-size:17px;font-weight:800;letter-spacing:.045em;color:var(--indigo);line-height:1.3}
+  .btn-copy{flex:none;display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;color:var(--indigo);background:#fff;border:1px solid var(--line2);border-radius:10px;padding:6px 10px;transition:.15s}
+  .btn-copy:active{transform:scale(.96)}
+  .btn-copy.done{color:#1E5E48;border-color:#BFDFCF;background:#EFF8F2}
+
+  /* ══════ STATS ══════ */
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:9px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:9px 10px;box-shadow:var(--sh)}
+  .stat .k{font-size:9px;font-weight:700;letter-spacing:.05em;color:var(--dim2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .stat .v{font-size:14.5px;font-weight:800;letter-spacing:-.04em;margin-top:2px}
+  .stat .v small{font-size:10px;font-weight:650;color:var(--dim);letter-spacing:0;margin-left:1px}
+
+  /* ══════ WEATHER ══════ */
+  .wx{margin-top:9px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;box-shadow:var(--sh);display:flex;align-items:center;gap:10px}
+  .wx .wxi{font-size:20px;line-height:1}
+  .wx .wxt{flex:1;min-width:0}
+  .wx .wxt b{display:block;font-size:11.5px;font-weight:750;letter-spacing:-.02em}
+  .wx .wxt span{display:block;font-size:10.5px;color:var(--dim);margin-top:1px}
+  .wx .wxv{text-align:right;flex:none}
+  .wx .wxv b{display:block;font-size:13px;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+  .wx .wxv span{display:block;font-size:9.5px;color:var(--dim2)}
+
+  /* ══════ TIMELINE ══════ */
+  .tl{position:relative}
+  .it{
+    display:grid;grid-template-columns:46px 20px 1fr;column-gap:2px;
+    padding-bottom:9px;position:relative;
+  }
+  .it .when{text-align:right;padding-top:9px;font-variant-numeric:tabular-nums}
+  .it .when b{display:block;font-size:12px;font-weight:800;letter-spacing:-.03em;color:var(--ink)}
+  .it .when span{display:block;font-size:8.5px;font-weight:650;color:var(--dim2);letter-spacing:-.01em;margin-top:1px}
+  .it .rail{position:relative;display:flex;justify-content:center}
+  .it .rail:before{content:"";position:absolute;top:0;bottom:-9px;left:50%;width:0;border-left:1.5px dashed var(--dash);transform:translateX(-.75px)}
+  .it:first-child .rail:before{top:14px}
+  .it:last-child .rail:before{bottom:auto;height:14px}
+  .it .node{position:relative;z-index:2;width:11px;height:11px;border-radius:50%;background:#fff;border:2.5px solid var(--nc,var(--indigo3));margin-top:12px;box-shadow:0 0 0 3px var(--bg)}
+  .it.key .node{background:var(--nc);box-shadow:0 0 0 3px var(--bg),0 0 0 6px rgba(58,78,143,.12)}
+  .it .body{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px 11px;box-shadow:0 1px 2px rgba(40,32,18,.04);min-width:0}
+  .it.key .body{border-color:#C9D2E8;background:linear-gradient(180deg,#FFFFFF,#FAFBFE);box-shadow:0 2px 6px rgba(36,50,100,.06),0 16px 32px -24px rgba(36,50,100,.45)}
+  .it.now .body{border-color:var(--indigo2);box-shadow:0 0 0 2px rgba(58,78,143,.14),var(--sh)}
+  .ih{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+  .ih h4{margin:0;font-size:13px;font-weight:750;letter-spacing:-.03em;line-height:1.35}
+  .tag{font-size:9px;font-weight:750;letter-spacing:.02em;padding:2px 6px;border-radius:5px;white-space:nowrap}
+  .tag.go{color:#28527A;background:#EAF2F8;border:1px solid #D2E3F0}
+  .tag.conf{color:#1E5E48;background:#E7F5ED;border:1px solid #C3E4D3}
+  .tag.walk{color:#6B6357;background:#F3F0E8;border:1px solid #E5DDCB}
+  .tag.opt{color:#7A5320;background:#FBF2E0;border:1px solid #EFDFBE}
+  .tag.tbd{color:#8A3A32;background:#FBEDEA;border:1px solid #F2D5CF}
+  .tag.now{color:#fff;background:var(--indigo2);border:1px solid var(--indigo2)}
+  .it p{margin:4px 0 0;font-size:11.5px;color:var(--dim);line-height:1.6}
+  .it p b{color:var(--ink);font-weight:650}
+  .it .note{margin-top:7px;padding:7px 9px;background:var(--bg2);border-radius:9px;font-size:10.5px;color:#5E574C;line-height:1.6;border:1px solid #EFE8D9}
+  .it .note b{color:var(--ink);font-weight:700}
+  .it .note.warn{background:#FDF4F1;border-color:#F1DAD3;color:#7B4438}
+  .it .links{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+  .chip-link{display:inline-flex;align-items:center;gap:4px;font-size:10.5px;font-weight:650;color:var(--indigo);background:#fff;border:1px solid var(--line2);border-radius:8px;padding:4px 8px;text-decoration:none}
+  .chip-link:active{transform:scale(.97)}
+  .cphoto{position:relative;margin:8px 0 0;border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#EDEAE2}
+  .cphoto img{display:block;width:100%;height:132px;object-fit:cover}
+  .cphoto.pv img{object-position:center 22%}
+  .cphoto figcaption{position:absolute;left:0;right:0;bottom:0;padding:14px 9px 6px;font-size:9.5px;color:#fff;background:linear-gradient(180deg,rgba(12,16,28,0),rgba(12,16,28,.72));letter-spacing:-.01em}
+  .cphoto button{position:absolute;inset:0;border:0;background:none;padding:0}
+
+  /* ══════ CALLOUT ══════ */
+  .callout{display:flex;gap:9px;margin-top:10px;padding:11px 12px;border-radius:14px;background:linear-gradient(135deg,#FFF9EC,#FDF5E4);border:1px solid #EFDFBD;box-shadow:var(--sh)}
+  .callout .ci{font-size:16px;line-height:1.3}
+  .callout b{display:block;font-size:12px;font-weight:750;letter-spacing:-.02em;color:#6B4E18}
+  .callout p{margin:3px 0 0;font-size:11px;color:#7A6338;line-height:1.6}
+  .callout a{color:#7A4E12;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+  .callout.quiet{background:linear-gradient(135deg,#F4F6FB,#EFF3FA);border-color:#D9E1F0}
+  .callout.quiet b{color:#2C3D6B}
+  .callout.quiet p{color:#52617E}
+  .callout.quiet a{color:#2C3D6B}
+
+  /* ══════ PLACE ══════ */
+  .place{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--sh)}
+  .place .pimg{position:relative;height:168px;background:#E8E5DC}
+  .place .pimg img{width:100%;height:100%;object-fit:cover;display:block}
+  .place .pimg .pcap{position:absolute;left:10px;bottom:9px;font-size:9.5px;color:#fff;background:rgba(12,16,28,.5);padding:3px 8px;border-radius:999px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+  .place .pbody{padding:13px 14px 14px}
+  .place h3{margin:0;font-size:17px;font-weight:800;letter-spacing:-.04em;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+  .place h3 .badge{font-size:9px;font-weight:750;color:var(--indigo);background:#EDF1FA;border:1px solid #D6DEED;padding:2px 7px;border-radius:999px;letter-spacing:0}
+  .place .addr{margin:3px 0 0;font-size:11px;color:var(--dim)}
+  .facts{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:11px}
+  .fact{background:var(--bg2);border:1px solid #EDE6D7;border-radius:10px;padding:7px 9px}
+  .fact.wide{grid-column:1 / -1}
+  .fact .k{font-size:9px;font-weight:750;letter-spacing:.04em;color:var(--dim2)}
+  .fact .v{font-size:11.5px;font-weight:650;margin-top:2px;line-height:1.45;letter-spacing:-.02em}
+  .fact .v small{font-weight:500;color:var(--dim);font-size:10.5px}
+  .acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:11px}
+  .act{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:700;text-decoration:none;padding:7px 11px;border-radius:10px;border:1px solid var(--line2);background:#fff;color:var(--ink)}
+  .act.pri{background:var(--indigo);border-color:var(--indigo);color:#fff}
+  .act.ghost{color:var(--dim);border-color:var(--line)}
+  .act:active{transform:scale(.98)}
+
+  .move{align-items:center;display:flex;gap:8px;margin:10px 2px;font-size:10.5px;color:var(--dim2)}
+  .move .ln{flex:1;height:1px;background:repeating-linear-gradient(90deg,var(--dash) 0 4px,transparent 4px 8px)}
+
+  /* ══════ DINNER ══════ */
+  .cands{display:grid;grid-template-columns:1fr;gap:8px}
+  .cand{position:relative;display:grid;grid-template-columns:34px 1fr;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 12px;box-shadow:var(--sh)}
+  .cand .cic{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;font-size:16px;background:var(--bg2);border:1px solid #EDE6D7}
+  .cand h4{margin:0;font-size:12.5px;font-weight:750;letter-spacing:-.03em;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+  .cand h4 .ty{font-size:9px;font-weight:700;color:#6B6357;background:#F3F0E8;border:1px solid #E5DDCB;padding:1px 6px;border-radius:5px}
+  .cand .met{margin:3px 0 0;font-size:10.5px;color:var(--dim);line-height:1.55}
+  .cand .met b{color:var(--ink);font-weight:650}
+  .cand .lnk{display:inline-flex;align-items:center;gap:3px;font-size:10px;font-weight:700;color:var(--indigo);text-decoration:none;margin-top:5px;border-bottom:1px solid rgba(58,78,143,.28);padding-bottom:1px}
+  .cand .pick{position:absolute;right:10px;top:10px;font-size:8.5px;font-weight:800;letter-spacing:.04em;color:#8A3A32;background:#FBEDEA;border:1px solid #F2D5CF;padding:2px 6px;border-radius:999px}
+  .cand .pick.done{color:#1E5E48;background:#E7F5ED;border-color:#C3E4D3}
+  .choice{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px;padding-top:8px;border-top:1px dashed var(--dash)}
+  .choice span{font-size:9.5px;color:var(--dim2);font-weight:650}
+  .choice button{font-size:9.5px;font-weight:700;border:1px solid var(--line2);background:#fff;border-radius:8px;padding:4px 8px;color:var(--dim)}
+  .choice button.on{background:var(--indigo);border-color:var(--indigo);color:#fff}
+
+  /* ══════ CHECKLIST ══════ */
+  .chkhead{background:linear-gradient(135deg,#26356B,#3A4E8F 62%,#5065A0);border-radius:16px;padding:14px 15px;color:#fff;box-shadow:var(--sh2);position:relative;overflow:hidden}
+  .chkhead:after{content:"";position:absolute;right:-28px;top:-34px;width:120px;height:120px;border-radius:50%;background:rgba(255,255,255,.08)}
+  .chkhead .t{font-size:11px;font-weight:700;letter-spacing:.02em;color:rgba(255,255,255,.78)}
+  .chkhead .n{display:flex;align-items:baseline;gap:4px;margin-top:3px}
+  .chkhead .n b{font-size:26px;font-weight:800;letter-spacing:-.05em;font-variant-numeric:tabular-nums}
+  .chkhead .n span{font-size:12px;color:rgba(255,255,255,.7);font-weight:650}
+  .bar{height:6px;border-radius:99px;background:rgba(255,255,255,.2);margin-top:9px;overflow:hidden}
+  .bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#F1D49B,#F7E7C6);transition:width .35s ease}
+  .chkhead .msg{margin-top:7px;font-size:10.5px;color:rgba(255,255,255,.82);line-height:1.5}
+  .cgroup{margin-top:14px}
+  .cgroup h3{margin:0 0 6px 2px;font-size:11px;font-weight:750;letter-spacing:.01em;color:var(--dim);display:flex;align-items:center;gap:6px}
+  .cgroup h3 .cnt{font-size:9.5px;font-weight:650;color:var(--dim2)}
+  .cgroup h3:before{content:"";width:5px;height:5px;border-radius:50%;background:var(--gold);flex:none}
+  .ck{display:grid;grid-template-columns:22px 1fr;gap:9px;align-items:start;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 11px;margin-bottom:6px;box-shadow:0 1px 2px rgba(40,32,18,.03);transition:.15s}
+  .ck .box{width:20px;height:20px;border-radius:6px;border:1.5px solid var(--line2);background:#fff;display:grid;place-items:center;font-size:12px;color:#fff;margin-top:1px;transition:.15s}
+  .ck .tx{min-width:0}
+  .ck .tx b{display:block;font-size:12px;font-weight:700;letter-spacing:-.02em;line-height:1.45}
+  .ck .tx span{display:block;font-size:10.5px;color:var(--dim);margin-top:2px;line-height:1.5}
+  .ck.on{background:#F4F8F5;border-color:#C9E1D4}
+  .ck.on .box{background:var(--jade);border-color:var(--jade)}
+  .ck.on .tx b{color:#4F5B53;text-decoration:line-through;text-decoration-color:rgba(60,107,89,.45)}
+  .ck.warnt{border-color:#EFD9CF}
+  .ck.warnt .box{border-color:#E2B7A8}
+
+  .linklist{display:grid;gap:6px}
+  .ll{display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;text-decoration:none;box-shadow:0 1px 2px rgba(40,32,18,.03)}
+  .ll .ic{font-size:15px}
+  .ll .tx{flex:1;min-width:0}
+  .ll .tx b{display:block;font-size:11.5px;font-weight:700;letter-spacing:-.02em}
+  .ll .tx span{display:block;font-size:10px;color:var(--dim2);margin-top:1px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .ll .go{font-size:12px;color:var(--dim2)}
+
+  /* ══════ LIGHTBOX / TOAST ══════ */
+  #lb{position:fixed;inset:0;z-index:80;display:none;align-items:center;justify-content:center;background:rgba(12,14,22,.9);padding:18px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+  #lb.on{display:flex}
+  #lb img{max-width:100%;max-height:86vh;border-radius:12px;box-shadow:0 30px 60px -20px rgba(0,0,0,.7)}
+  #lb .cap{position:absolute;left:16px;right:16px;bottom:calc(18px + env(safe-area-inset-bottom));font-size:11px;color:rgba(255,255,255,.8);text-align:center;line-height:1.5}
+  #lb .x{position:absolute;right:14px;top:calc(14px + env(safe-area-inset-top));width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.12);color:#fff;font-size:16px}
+  #toast{position:fixed;left:50%;bottom:calc(78px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(10px);z-index:90;background:rgba(20,26,44,.94);color:#fff;font-size:11.5px;font-weight:650;padding:9px 14px;border-radius:999px;opacity:0;pointer-events:none;transition:.22s;white-space:nowrap;max-width:90vw;overflow:hidden;text-overflow:ellipsis}
+  #toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+
+  /* ══════ DESKTOP ══════ */
+  @media(min-width:720px){
+    main{padding:22px 20px 40px}
+    .hero-in{padding-right:150px}
+    h1{font-size:34px}
+    .dday{right:26px;top:calc(env(safe-area-inset-top) + 28px);padding:9px 14px}
+    .dday b{font-size:23px}
+    .tk-main{padding:20px 22px 16px 25px}
+    .tk-time b{font-size:30px}
+    .tk-title{font-size:22px}
+    .ticket.is-wide{grid-template-columns:1fr 260px}
+    .tk-stub{border-top:0;border-left:1.5px dashed var(--dash);flex-direction:column;justify-content:center;align-items:flex-start;padding:18px 20px}
+    .tk-stub:before{left:-8px;top:-8px}
+    .tk-stub:after{left:-8px;right:auto;top:auto;bottom:-8px}
+    .tk-no{font-size:21px;letter-spacing:.05em}
+    .btn-copy{margin-top:9px}
+    .stats{grid-template-columns:repeat(3,1fr);gap:9px}
+    .stat{padding:11px 13px}
+    .stat .v{font-size:17px}
+    .cands{grid-template-columns:1fr 1fr}
+    .cphoto img{height:176px}
+    .it{grid-template-columns:54px 24px 1fr}
+    .it .when b{font-size:12.5px}
+    .facts{grid-template-columns:repeat(3,1fr)}
+    .fact.wide{grid-column:span 3}
+    .place .pimg{height:230px}
+    .it .body{padding:12px 15px 13px}
+    .ih h4{font-size:14px}
+    .it p{font-size:12px}
+  }
+  @media(max-width:359px){
+    h1{font-size:24px}
+    .it{grid-template-columns:40px 18px 1fr}
+    .stats{grid-template-columns:1fr 1fr}
+    .stat:last-child{grid-column:span 2}
+  }
+  @media(prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+<div id="app">
+
+  <header class="hero">
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 800 250" preserveAspectRatio="xMidYMax slice">
+        <g opacity=".5">
+          <circle cx="672" cy="74" r="46" fill="rgba(255,255,255,.06)"/>
+          <circle cx="672" cy="74" r="46" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="1"/>
+        </g>
+        <g stroke="rgba(255,255,255,.42)" fill="none" stroke-width="1.15" stroke-linecap="round">
+          <!-- 지면 -->
+          <path d="M0 232 H800"/>
+          <!-- 박물관 본관 -->
+          <path d="M170 232 V152 H648 V232"/>
+          <path d="M160 152 H658"/>
+          <path d="M170 166 H648" opacity=".5"/>
+          <!-- 기둥 -->
+          <g opacity=".34">
+            <path d="M188 166 V232 M212 166 V232 M236 166 V232 M260 166 V232 M284 166 V232"/>
+            <path d="M532 166 V232 M556 166 V232 M580 166 V232 M604 166 V232 M628 166 V232"/>
+          </g>
+          <!-- 중앙 유리 홀 -->
+          <path d="M352 152 V120 H466 V152"/>
+          <path d="M344 120 H474"/>
+          <path d="M352 132 H466" opacity=".45"/>
+          <g opacity=".4">
+            <path d="M368 120 V152 M386 120 V152 M404 120 V152 M422 120 V152 M440 120 V152"/>
+          </g>
+          <!-- 입구 -->
+          <path d="M392 232 V196 H428 V232" opacity=".7"/>
+        </g>
+        <!-- 경천사지 십층석탑 실루엣 -->
+        <g stroke="rgba(255,255,255,.5)" fill="none" stroke-width="1.1" stroke-linejoin="round">
+          <path d="M96 232 V206 H134 V232"/>
+          <path d="M100 206 V196 H130 V206"/>
+          <path d="M103 196 V186 H127 V186"/>
+          <path d="M106 186 V177 H124 V177"/>
+          <path d="M109 177 V168 H121 V168"/>
+          <path d="M112 168 V159 H118 V159"/>
+          <path d="M115 159 V150 M115 145 V141"/>
+          <path d="M92 232 H138" opacity=".6"/>
+        </g>
+        <!-- 겨울 나무 -->
+        <g stroke="rgba(255,255,255,.32)" fill="none" stroke-width="1" stroke-linecap="round">
+          <path d="M718 232 V196 M718 208 L704 194 M718 214 L733 200 M718 222 L706 214"/>
+          <path d="M756 232 V204 M756 214 L745 204 M756 220 L768 209"/>
+        </g>
+      </svg>
+    </div>
+    <div class="hero-in">
+      <div class="kicker"><span class="en">SEOUL · DAY TRIP</span><span class="bar"></span>국립중앙박물관 · 용산</div>
+      <h1>국중박 · 용산 하루<small>3인</small></h1>
+      <p class="dates">2026.12.06 (일) 당일치기<br><b>대전 관저동 출발</b> · 아이오닉6 자차 · 시윤이 첫 방문</p>
+    </div>
+    <div class="dday"><b id="dnum">D—</b><span id="dsub">나들이까지</span></div>
+    <div class="hero-chips">
+      <span class="hchip">🚗 <b>07:15</b> 출발</span>
+      <span class="hchip">🎟️ <b>10:30</b> 해설 확정</span>
+      <span class="hchip">👨‍👩‍👧 <b>3인</b> 가족</span>
+      <span class="hchip">🍽️ 저녁 <b>미정</b></span>
+    </div>
+  </header>
+
+  <nav id="nav">
+    <div class="nin">
+      <button data-tab="plan" class="on"><span class="ic">🕘</span>일정</button>
+      <button data-tab="place"><span class="ic">📍</span>장소</button>
+      <button data-tab="prep"><span class="ic">✅</span>준비</button>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ══════════ 일정 ══════════ -->
+    <section class="tab on" id="tab-plan">
+
+      <div class="sec"><h2>확정 예약</h2><span>3인 당첨</span></div>
+      <article class="ticket is-wide">
+        <div class="tk-main">
+          <div class="tk-top"><span class="tk-badge">✓ 예약 확정</span><span class="tk-free">무료</span></div>
+          <h3 class="tk-title">스마트 큐레이터<br><em>‘박물관 명품 산책’</em></h3>
+          <div class="tk-time"><b>10:30</b><span class="dash"></span><b>11:30</b><span class="dur">60분 해설</span></div>
+          <dl class="tk-rows">
+            <div class="tkr"><span class="k">집결</span><span class="v"><b>상설전시관 으뜸홀 안내데스크</b><small>시작 10분 전 도착 · 10분이 지나면 입장 불가</small></span></div>
+            <div class="tkr"><span class="k">인원</span><span class="v"><b>3인</b> · 어린이 1, 성인 2</span></div>
+            <div class="tkr"><span class="k">계정</span><span class="v">museum.go.kr <b>terious0099</b></span></div>
+          </dl>
+        </div>
+        <div class="tk-stub">
+          <div>
+            <div class="tk-lbl">Reservation No.</div>
+            <div class="tk-no mono" id="resNo">300000060237</div>
+          </div>
+          <button class="btn-copy" id="copyBtn" type="button">📋 복사</button>
+        </div>
+      </article>
+
+      <div class="stats">
+        <div class="stat"><div class="k">편도 이동</div><div class="v">2시간 15분<small>자차</small></div></div>
+        <div class="stat"><div class="k">박물관 체류</div><div class="v">6시간<small>09:30~15:30</small></div></div>
+        <div class="stat"><div class="k">확정 예약</div><div class="v">1건<small>3인</small></div></div>
+      </div>
+
+      <div class="wx" id="wx">
+        <div class="wxi">🌤️</div>
+        <div class="wxt"><b>12/6 서울 예보</b><span id="wxdesc">예보를 불러오는 중…</span></div>
+        <div class="wxv"><b id="wxtemp">—</b><span id="wxpop">강수 —</span></div>
+      </div>
+
+      <div class="sec"><h2>시간별 동선</h2><span>07:15 → 17:30</span></div>
+
+      <div class="tl" id="tl">
+
+        <article class="it" data-start="435" data-end="570" style="--nc:#5B6FA6">
+          <div class="when"><b>07:15</b><span>출발</span></div>
+          <div class="rail"><span class="node"></span></div>
+          <div class="body">
+            <div class="ih"><h4>다온숲 3단지 출발</h4><span class="tag go">자차</span></div>
+            <p>아이오닉6로 <b>대전 관저동 → 서울 용산</b>. 09:30 도착 기준으로 <b>2시간 15분</b>을 잡았습니다. 주말 아침이라 출발 직전 실시간 도로 상황만 한 번 확인하세요.</p>
+            <div class="links">
+              <a class="chip-link" href="https://www.google.com/maps/dir/?api=1&origin=%EB%8C%80%EC%A0%84%20%EC%84%9C%EA%B5%AC%20%EA%B4%80%EC%A0%80%EB%8F%99&destination=%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC%EA%B4%80&travelmode=driving" target="_blank" rel="noopener">🧭 길찾기</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="it key" data-start="570" data-end="590" style="--nc:#3A4E8F">
+          <div class="when"><b>09:30</b><span>도착</span></div>
+          <div class="rail"><span class="node"></span></div>
+          <div class="body">
+            <div class="ih"><h4>국립중앙박물관 도착 · 주차</h4><span class="tag opt">오픈런</span></div>
+            <p>개관 09:30에 맞춰 도착. <b>10:30이 넘으면 만차 대기</b>가 생기니 서두릅니다. 관람객 주차는 <b>지하 1층 522대</b>(옥외 149대)입니다.</p>
+            <div class="note">
+              <b>주차요금</b> 승용차 60분 1,000원 · 이후 10분당 500원 · 하루 최대 30,000원(06:00~23:00).<br>
+              아이오닉6는 <b>환경친화차 50% 감면</b>이 무인정산기에서 자동 적용됩니다. 입차 후 20분 안에 나가면 무료, 정산 후 20분이 지나면 요금이 다시 붙습니다.
+            </div>
+            <div class="links">
+              <a class="chip-link" href="https://mvcm.museum.go.kr/MUSEUM/contents/M0106040000.do?menuId=parking-map" target="_blank" rel="noopener">🅿️ 주차 안내</a>
+              <a class="chip-link" href="https://map.naver.com/p/search/%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC%EA%B4%80" target="_blank" rel="noopener">🗺️ 네이버지도</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="it" data-start="590" data-end="620" style="--nc:#7B3F5C">
+          <div class="when"><b>09:40</b><span>관람</span></div>
+          <div class="rail"><span class="node"></span></div>
+          <div class="body">
+            <div class="ih"><h4>사유의 방 · 디지털 실감 영상관</h4><span class="tag walk">자유</span></div>
+            <p>해설 시작 전 <b>사유의 방</b>(국보 78·83 반가사유상)과 <b>디지털 실감 영상관 1·3관</b>을 먼저 봅니다. 시윤이에게 가장 먼저 보여줄 곳입니다.</p>
+            <figure class="cphoto pv">
+              <img src="images/pensive.jpg" alt="반가사유상" loading="lazy" width="640" height="1065">
+              <figcaption>사유의 방 — 반가사유상(국보 78)</figcaption>
+              <button type="button" data-img="images/pensive.jpg" data-cap="사유의 방 · 반가사유상(국보 78)" aria-label="사진 크게 보기"></button>
+            </figure>
+          </div>
+        </article>
+
+        <article class="it key" data-start="620" data-end="630" style="--nc:#3A4E8F">
+          <div class="when"><b>10:20</b><span>집결</span></div>
+          <div class="rail"><span class="node"></span></div>
+          <div class="body">
+            <div class="ih"><h4>으뜸홀 안내데스크 도착</h4><span class="tag conf">확정</span></div>
+            <p>상설전시관 입구를 들어서면 바로 <b>으뜸홀</b>입니다. 안내데스크에서 예약번호 <b class="mono">300000060237</b>을 보여주고 인원(3인)을 확인합니다.</p>
+            <div class="note warn"><b>10:30이 지나면 참여할 수 없습니다.</b> 사유의 방은 해설 뒤에 다시 들러도 되니, 10:15에는 으뜸홀로 이동하세요.</div>
+          </div>
+        </article>
+
+        <article class="it key" data-start="630" data-end="690" style="--nc:#243264">
+          <div class="when"><b>10:30</b><span>해설</span></div>
+          <div class="rail"><span class="node"></span></div>
+          <div class="body">
+            <div class="ih"><h4>스마트 큐레이터 ‘박물관 명품 산책’</h4><span class="tag conf">확정</span></div>
+            <p>큐레이터 해설과 함께 대표 소장품을 도는 <b>60분</b> 코스. 어린이 1명 포함 3인으로 예약 완료(무료)입니다.</p>
+          </div>
+        </article>
+
+        <article class="it" data-start="690" data-end="780" style="--nc:#B4553A">
+          <div class="when"><b>11:30</b><span>점심</span></div>
+          <div class="rail"><span class="node"></span></div>
+          <div class="body">
+            <div class="ih"><h4>푸드코트에서 점심</h4><span class="tag walk">푸드코트</span></div>
+            <p><b>경천사탑 식당은 11/23부터 공사 휴점</b>이라 푸드코트를 이용합니다. 해설이 끝나면 바로 내려가 <b>자리를 먼저 잡고</b> 나눠 주문하세요.</p>
+            <div class="note">점심 뒤에 1층 <b>역사의 길 끝 경천사지 십층석탑</b>(국보 86)을 지나며 2·3층 회랑에서도 올려다볼 수 있습니다.</div>
+          </div>
+        </article>
+
+        <article class="it" data-start="780" data-end="930" style="--nc:#3C6B59">
+          <div class="when"><b>13:00</b><span>관람</span></div>
+          <div class="rail"><span class="node"></span></div>
+          <div class="body">
+            <div class="ih"><h4>오후 자유 관람 · 뮷즈샵</h4><span class="tag walk">자유</span></div>
+            <p>상설전시관을 천천히 돌고 <b>뮷즈샵</b>에서 시윤이 굿즈를 고릅니다. 15:30 출차를 위해 15:15에는 주차장으로.</p>
+            <figure class="cphoto">
+              <img src="images/pagoda.jpg" alt="경천사지 십층석탑" loading="lazy" width="760" height="1140">
+              <figcaption>경천사지 십층석탑(국보 86) · 1층 역사의 길 끝</figcaption>
+              <button type="button" data-img="images/pagoda.jpg" data-cap="경천사지 십층석탑(국보 86)" aria-label="사진 크게 보기"></button>
+            </figure>
+            <div class="note">
+              <b>선택지</b><br>
+              · <b>15:00 스마트 큐레이터 ‘조선시대 관료의 길’</b> — 대기자 접수되면 참여 가능<br>
+              · <b>어린이박물관</b> — 13:00 / 14:30 / 16:00 회차 여유(회차별 예약제)<br>
+              · 13:30 선사관 해설은 이미 마감·매진
+            </div>
+          </div>
+        </article>
+
+        <article class="it" data-start="930" data-end="960" style="--nc:#5B6FA6">
+          <div class="when"><b>15:30</b><span>이동</span></div>
+          <div class="rail"><span class="node"></span></div>
+          <div class="body">
+            <div class="ih"><h4>출차 → 용산 아이파크몰</h4><span class="tag go">차 5~7분</span></div>
+            <p>무인정산기에서 정산하고 출차. 차로 <b>5~7분</b> 거리입니다. 아이파크몰 주차는 <b>영수증·차량번호 등록</b>을 잊지 마세요.</p>
+            <div class="links">
+              <a class="chip-link" href="https://www.google.com/maps/dir/?api=1&origin=%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC%EA%B4%80&destination=%EC%9A%A9%EC%82%B0%20%EC%95%84%EC%9D%B4%ED%8C%8C%ED%81%AC%EB%AA%B0&travelmode=driving" target="_blank" rel="noopener">🧭 길찾기</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="it" data-start="960" data-end="1020" style="--nc:#9B7628">
+          <div class="when"><b>16:00</b><span>구경</span></div>
+          <div class="rail"><span class="node"></span></div>
+          <div class="body">
+            <div class="ih"><h4>아이파크몰 6층 굿즈샵 · 팝업</h4><span class="tag walk">자유</span></div>
+            <p>6층을 중심으로 굿즈샵과 팝업을 구경합니다. 시윤이 캐릭터 굿즈는 여기서 마무리.</p>
+          </div>
+        </article>
+
+        <article class="it" data-start="1020" data-end="1050" style="--nc:#8A3A32">
+          <div class="when"><b>17:00</b><span>저녁</span></div>
+          <div class="rail"><span class="node"></span></div>
+          <div class="body">
+            <div class="ih"><h4>6~7층 이른 저녁</h4><span class="tag tbd">미정</span></div>
+            <p>후보는 <b>서리재 · 호우섬/크리스탈제이드 · 토끼정 · 아웃백</b>. 경화 님 의견을 확인한 뒤 정합니다.</p>
+            <div class="links"><a class="chip-link" href="#place" data-goto="place">🍽️ 후보 4곳 비교</a></div>
+          </div>
+        </article>
+
+        <article class="it" data-start="1050" data-end="1290" style="--nc:#6A6358">
+          <div class="when"><b>17:30</b><span>귀가</span></div>
+          <div class="rail"><span class="node"></span></div>
+          <div class="body">
+            <div class="ih"><h4>대전으로 귀가</h4><span class="tag go">자차</span></div>
+            <p>이른 저녁을 먹고 바로 출발하면 늦지 않게 대전에 도착합니다. 아이파크몰 주차 정산은 <b>식당에서 차량번호 등록</b>으로 처리하세요.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="callout">
+        <div class="ci">🎈</div>
+        <div>
+          <b>시윤이 국중박 첫 방문</b>
+          <p>해설 60분이 가장 중요한 일정입니다. 그 앞뒤는 아이가 지치면 줄여도 되는 자유 시간으로 잡아 두었어요. 오후에는 뮷즈샵과 어린이박물관을 선택지로.</p>
+        </div>
+      </div>
+
+      <div class="callout quiet">
+        <div class="ci">🌡️</div>
+        <div>
+          <b>12월 서울, 실내 위주로</b>
+          <p>박물관 안은 따뜻하지만 주차장에서 입구까지, 아이파크몰로 옮기는 5~7분은 밖입니다. 겉옷과 목도리를 차에 두고 다니세요.</p>
+        </div>
+      </div>
+
+      <p class="footnote">
+        <b>12/6(일)은 정상 개관</b>입니다. 12월 정기휴실은 다음 날인 <b>12/7(월)</b>이고, 상설전시관·어린이박물관·무료 특별전시는 <b>관람료 무료</b>입니다. 일요일 관람시간은 <b>09:30~17:30</b>(입장 마감 17:00)이라 오후 일정에 여유가 있습니다.
+      </p>
+    </section>
+
+    <!-- ══════════ 장소 ══════════ -->
+    <section class="tab" id="tab-place">
+
+      <div class="sec" style="margin-top:2px"><h2>국립중앙박물관</h2><span>09:30~15:30</span></div>
+      <article class="place">
+        <div class="pimg">
+          <img src="images/museum.jpg" alt="국립중앙박물관 전경" loading="lazy" width="1000" height="630">
+          <span class="pcap">국립중앙박물관 · 서빙고로 137</span>
+        </div>
+        <div class="pbody">
+          <h3>국립중앙박물관 <span class="badge">본관</span></h3>
+          <p class="addr">서울 용산구 서빙고로 137 · 02-2077-9000</p>
+          <div class="facts">
+            <div class="fact"><div class="k">관람시간 (일)</div><div class="v">09:30 – 17:30<small> 입장마감 17:00</small></div></div>
+            <div class="fact"><div class="k">관람료</div><div class="v">무료<small> 유료 기획전 제외</small></div></div>
+            <div class="fact"><div class="k">주차</div><div class="v">지하1층 522대<small> 옥외 149대</small></div></div>
+            <div class="fact wide"><div class="k">주차요금 (승용차)</div><div class="v">60분 1,000원 · 이후 10분당 500원 · 1일 최대 30,000원 <small>— 환경친화차 50% 감면 자동 적용</small></div></div>
+          </div>
+          <div class="acts">
+            <a class="act pri" href="https://map.naver.com/p/search/%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC%EA%B4%80" target="_blank" rel="noopener">네이버지도</a>
+            <a class="act" href="https://www.google.com/maps/search/?api=1&query=%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC%EA%B4%80%20%EC%84%9C%EB%B9%99%EA%B3%A0%EB%A1%9C%20137" target="_blank" rel="noopener">구글지도</a>
+            <a class="act ghost" href="https://www.museum.go.kr/MUSEUM/contents/M4001000000.do?schM=mypage_reserve_total" target="_blank" rel="noopener">예약 확인</a>
+            <a class="act ghost" href="https://mvcm.museum.go.kr/MUSEUM/contents/M0101000000.do" target="_blank" rel="noopener">관람 안내</a>
+          </div>
+        </div>
+      </article>
+
+      <div class="move"><span>🚗 5~7분</span><span class="ln"></span><span>15:30 출차</span></div>
+
+      <div class="sec"><h2>용산 아이파크몰</h2><span>16:00~17:30</span></div>
+      <article class="place">
+        <div class="pbody" style="padding-top:15px">
+          <h3>용산 아이파크몰 <span class="badge">6~7층</span></h3>
+          <p class="addr">서울 용산구 한강대로23길 55 · 용산역 직결</p>
+          <div class="facts">
+            <div class="fact"><div class="k">16:00 – 17:00</div><div class="v">6층 굿즈샵 · 팝업<small> 시윤이 굿즈</small></div></div>
+            <div class="fact"><div class="k">17:00 – 17:30</div><div class="v">6~7층 이른 저녁<small> 후보 4곳</small></div></div>
+            <div class="fact wide"><div class="k">참고</div><div class="v">식당가는 <b>테이스트파크</b>(서관 4~7층)와 <b>더 센터·리빙파크</b> 7층으로 나뉩니다. 같은 7층이어도 건물이 달라 매장 위치를 먼저 확인하세요.</div></div>
+          </div>
+          <div class="acts">
+            <a class="act pri" href="https://map.naver.com/p/search/%EC%9A%A9%EC%82%B0%20%EC%95%84%EC%9D%B4%ED%8C%8C%ED%81%AC%EB%AA%B0" target="_blank" rel="noopener">네이버지도</a>
+            <a class="act" href="https://www.google.com/maps/search/?api=1&query=%EC%9A%A9%EC%82%B0%20%EC%95%84%EC%9D%B4%ED%8C%8C%ED%81%AC%EB%AA%B0%20%ED%95%9C%EA%B0%95%EB%8C%80%EB%A1%9C23%EA%B8%B8%2055" target="_blank" rel="noopener">구글지도</a>
+          </div>
+        </div>
+      </article>
+
+      <div class="sec"><h2>저녁 후보</h2><span>미정 · 경화 님 의견 확인 중</span></div>
+      <div class="cands" id="cands">
+        <article class="cand" data-id="seorijae">
+          <div class="cic">🍲</div>
+          <div>
+            <h4>서리재 <span class="ty">한식</span></h4>
+            <p class="met"><b>테이스트파크 서관 7층</b> · 11:00–22:00(라스트오더 20:40)<br>따뜻한 한상·직화구이. 부모님과 와도 편한 쪽.</p>
+            <a class="lnk" href="https://map.naver.com/p/search/%EC%84%9C%EB%A6%AC%EC%9E%AC%20%EC%9A%A9%EC%82%B0%EC%95%84%EC%9D%B4%ED%8C%8C%ED%81%AC%EB%AA%B0" target="_blank" rel="noopener">지도에서 보기 ›</a>
+          </div>
+          <span class="pick">미정</span>
+        </article>
+        <article class="cand" data-id="houseom">
+          <div class="cic">🥟</div>
+          <div>
+            <h4>호우섬 <span class="ty">중식·딤섬</span></h4>
+            <p class="met"><b>테이스트파크 7층</b> · 홍콩식 딤섬<br>여럿이 나눠 먹기 좋아 아이와 무난.</p>
+            <a class="lnk" href="https://map.naver.com/p/search/%ED%98%B8%EC%9A%B0%EC%84%AC%20%EC%9A%A9%EC%82%B0%EC%95%84%EC%9D%B4%ED%8C%8C%ED%81%AC%EB%AA%B0" target="_blank" rel="noopener">지도에서 보기 ›</a>
+          </div>
+          <span class="pick">미정</span>
+        </article>
+        <article class="cand" data-id="crystal">
+          <div class="cic">🍜</div>
+          <div>
+            <h4>크리스탈제이드 상하이 팰리스 <span class="ty">중식</span></h4>
+            <p class="met"><b>리빙파크 7층</b> · 11:00–21:00(라스트오더 20:30)<br>소롱포·딴딴면. 어린이 메뉴 있음.</p>
+            <a class="lnk" href="https://map.naver.com/p/search/%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%83%88%EC%A0%9C%EC%9D%B4%EB%93%9C%20%EC%9A%A9%EC%82%B0%EC%95%84%EC%9D%B4%ED%8C%8C%ED%81%AC%EB%AA%B0" target="_blank" rel="noopener">지도에서 보기 ›</a>
+          </div>
+          <span class="pick">미정</span>
+        </article>
+        <article class="cand" data-id="tokkijung">
+          <div class="cic">🍛</div>
+          <div>
+            <h4>토끼정 <span class="ty">일식·퓨전</span></h4>
+            <p class="met"><b>테이스트파크 6층</b> · 11:00–22:00<br>가볍게 먹고 바로 출발하기 좋은 구성.</p>
+            <a class="lnk" href="https://map.naver.com/p/search/%ED%86%A0%EB%81%BC%EC%A0%95%20%EC%9A%A9%EC%82%B0%EC%95%84%EC%9D%B4%ED%8C%8C%ED%81%AC%EB%AA%B0" target="_blank" rel="noopener">지도에서 보기 ›</a>
+          </div>
+          <span class="pick">미정</span>
+        </article>
+        <article class="cand" data-id="outback">
+          <div class="cic">🥩</div>
+          <div>
+            <h4>아웃백 <span class="ty">양식</span></h4>
+            <p class="met"><b>더 센터 7층</b> · 10:30–22:00<br>확실한 한 끼. 주말 저녁엔 대기가 있을 수 있음.</p>
+            <a class="lnk" href="https://map.naver.com/p/search/%EC%95%84%EC%9B%83%EB%B0%B1%20%EC%9A%A9%EC%82%B0%EC%97%AD" target="_blank" rel="noopener">지도에서 보기 ›</a>
+          </div>
+          <span class="pick">미정</span>
+        </article>
+      </div>
+      <div class="choice">
+        <span>오늘 고른 곳:</span>
+        <button type="button" data-pick="seorijae">서리재</button>
+        <button type="button" data-pick="houseom">호우섬</button>
+        <button type="button" data-pick="crystal">크리스탈제이드</button>
+        <button type="button" data-pick="tokkijung">토끼정</button>
+        <button type="button" data-pick="outback">아웃백</button>
+      </div>
+      <p class="footnote">표시한 영업시간은 <b>2026-11-29 확인</b> 기준입니다. 17:00은 저녁 피크 전이라 대기가 짧은 편이지만, 주말 저녁에는 15분 안팎 대기가 생길 수 있습니다. 고른 곳은 이 브라우저에만 저장됩니다.</p>
+
+      <div class="callout quiet">
+        <div class="ci">🧭</div>
+        <div>
+          <b>동선 한 줄</b>
+          <p>관저동 → 국중박(09:30) → 아이파크몰(16:00) → 대전. 두 곳이 차로 5~7분이라 오후 이동 부담이 거의 없습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ 준비 ══════════ -->
+    <section class="tab" id="tab-prep">
+      <div class="chkhead">
+        <div class="t">12월 6일 준비 체크</div>
+        <div class="n"><b id="chkDone">0</b><span>/ <span id="chkTotal">0</span> 완료</span></div>
+        <div class="bar"><i id="chkBar"></i></div>
+        <div class="msg" id="chkMsg">하나씩 눌러 체크하세요. 이 브라우저에 저장됩니다.</div>
+      </div>
+
+      <div class="sec"><h2>체크리스트</h2><span>눌러서 체크</span></div>
+      <div id="chkGroups"></div>
+
+      <div class="sec"><h2>바로 가는 링크</h2><span>당일 아침용</span></div>
+      <div class="linklist">
+        <a class="ll" href="https://www.museum.go.kr/MUSEUM/contents/M4001000000.do?schM=mypage_reserve_total" target="_blank" rel="noopener">
+          <span class="ic">🎟️</span><span class="tx"><b>국중박 예약현황 (마이페이지)</b><span>예약번호 300000060237 확인</span></span><span class="go">›</span>
+        </a>
+        <a class="ll" href="https://map.naver.com/p/search/%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%B0%95%EB%AC%BC%EA%B4%80" target="_blank" rel="noopener">
+          <span class="ic">🏛️</span><span class="tx"><b>국립중앙박물관 지도</b><span>서울 용산구 서빙고로 137</span></span><span class="go">›</span>
+        </a>
+        <a class="ll" href="https://map.naver.com/p/search/%EC%9A%A9%EC%82%B0%20%EC%95%84%EC%9D%B4%ED%8C%8C%ED%81%AC%EB%AA%B0" target="_blank" rel="noopener">
+          <span class="ic">🏬</span><span class="tx"><b>용산 아이파크몰 지도</b><span>서울 용산구 한강대로23길 55</span></span><span class="go">›</span>
+        </a>
+        <a class="ll" href="https://mvcm.museum.go.kr/MUSEUM/contents/M0101000000.do" target="_blank" rel="noopener">
+          <span class="ic">ℹ️</span><span class="tx"><b>국중박 관람 안내</b><span>관람시간·휴실일·관람료</span></span><span class="go">›</span>
+        </a>
+        <a class="ll" href="https://mvcm.museum.go.kr/MUSEUM/contents/M0106040000.do?menuId=parking-map" target="_blank" rel="noopener">
+          <span class="ic">🅿️</span><span class="tx"><b>국중박 주차 안내</b><span>지하1층 522대 · 요금·감면</span></span><span class="go">›</span>
+        </a>
+      </div>
+
+      <div class="sec"><h2>알아 둘 것</h2><span>당일 주의</span></div>
+      <div class="callout">
+        <div class="ci">⏰</div>
+        <div>
+          <b>해설은 10분 늦으면 끝</b>
+          <p>10:30 시작, <b>10:40 이후 입장 불가</b>입니다. 09:30 도착·주차가 밀리면 해설을 먼저 챙기고 사유의 방은 뒤로 미루세요.</p>
+        </div>
+      </div>
+      <div class="callout quiet">
+        <div class="ci">🍚</div>
+        <div>
+          <b>점심은 푸드코트</b>
+          <p>경천사탑 식당은 <b>11/23부터 공사 휴점</b>입니다. 11:30 해설 직후가 가장 붐비니 자리부터 잡으세요.</p>
+        </div>
+      </div>
+
+      <p class="footnote">
+        사진: Wikimedia Commons — 국립중앙박물관 전경(Jinah78, CC BY-SA 3.0) · 경천사지 십층석탑(Ethan Doyle White, CC BY-SA 4.0) · 반가사유상(국립중앙박물관, KOGL 제1유형).<br>
+        관람시간·주차요금·휴실일은 2026-11-29 국립중앙박물관 누리집 기준입니다.
+      </p>
+    </section>
+  </main>
+</div>
+
+<div id="toast"></div>
+<div id="lb" aria-hidden="true">
+  <button class="x" type="button" aria-label="닫기">✕</button>
+  <img alt="">
+  <div class="cap"></div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+  var $ = function(s){ return document.querySelector(s); };
+  var $$ = function(s){ return Array.prototype.slice.call(document.querySelectorAll(s)); };
+  function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  var toastT = null;
+  function toast(msg){
+    var el = $('#toast'); el.textContent = msg; el.classList.add('on');
+    clearTimeout(toastT); toastT = setTimeout(function(){ el.classList.remove('on'); }, 1900);
+  }
+  function store(k, v){ try{ localStorage.setItem(k, v); }catch(e){} }
+  function load(k){ try{ return localStorage.getItem(k); }catch(e){ return null; } }
+
+  /* ───── D-day ───── */
+  var TRIP_DAY = '2026-12-06';
+  function kstNow(){
+    // 기기 시간대와 무관하게 한국 시간 기준 날짜 계산
+    var now = new Date();
+    var utc = now.getTime() + now.getTimezoneOffset() * 60000;
+    return new Date(utc + 9 * 3600000);
+  }
+  function ymd(d){
+    return d.getFullYear() + '-' + ('0'+(d.getMonth()+1)).slice(-2) + '-' + ('0'+d.getDate()).slice(-2);
+  }
+  function renderDday(){
+    var n = kstNow();
+    var today = ymd(n);
+    var a = new Date(today + 'T00:00:00Z').getTime();
+    var b = new Date(TRIP_DAY + 'T00:00:00Z').getTime();
+    var diff = Math.round((b - a) / 86400000);
+    var num = $('#dnum'), sub = $('#dsub');
+    if(diff > 0){ num.textContent = 'D-' + diff; sub.textContent = '나들이까지'; }
+    else if(diff === 0){ num.textContent = '오늘'; sub.textContent = '국중박 가는 날'; }
+    else { num.textContent = 'D+' + (-diff); sub.textContent = '다녀온 뒤'; }
+  }
+  renderDday();
+  setInterval(renderDday, 60000);
+
+  /* ───── 예약번호 복사 ───── */
+  var btn = $('#copyBtn');
+  btn.addEventListener('click', function(){
+    var txt = '300000060237';
+    function ok(){ btn.classList.add('done'); btn.textContent = '✓ 복사됨'; toast('예약번호를 복사했어요'); setTimeout(function(){ btn.classList.remove('done'); btn.textContent = '📋 복사'; }, 2000); }
+    function fb(){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = txt; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select(); document.execCommand('copy');
+        document.body.removeChild(ta); ok();
+      }catch(e){ toast('복사가 안 되면 길게 눌러 선택하세요'); }
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(txt).then(ok, fb);
+    } else { fb(); }
+  });
+
+  /* ───── 탭 ───── */
+  function switchTab(name){
+    $$('#nav button').forEach(function(b){ b.classList.toggle('on', b.getAttribute('data-tab') === name); });
+    $$('.tab').forEach(function(t){ t.classList.toggle('on', t.id === 'tab-' + name); });
+    window.scrollTo({ top: 0, behavior: 'auto' });
+  }
+  $$('#nav button').forEach(function(b){
+    b.addEventListener('click', function(){ switchTab(b.getAttribute('data-tab')); });
+  });
+  $$('[data-goto]').forEach(function(el){
+    el.addEventListener('click', function(e){ e.preventDefault(); switchTab(el.getAttribute('data-goto')); });
+  });
+
+  /* ───── 지금 표시 ───── */
+  function markNow(){
+    var n = kstNow();
+    if(ymd(n) !== TRIP_DAY){ return; }
+    var mins = n.getHours() * 60 + n.getMinutes();
+    var found = null;
+    $$('#tl .it').forEach(function(it){
+      var s = parseInt(it.getAttribute('data-start'), 10);
+      var e = parseInt(it.getAttribute('data-end'), 10);
+      it.classList.remove('now');
+      var v = it.querySelector('.tag.now');
+      if(v) v.remove();
+      if(mins >= s && mins < e){
+        it.classList.add('now'); found = it;
+        var h = it.querySelector('.ih');
+        if(h){
+          var sp = document.createElement('span'); sp.className = 'tag now'; sp.textContent = '지금';
+          h.appendChild(sp);
+        }
+      }
+    });
+    if(found && found.getBoundingClientRect().top > window.innerHeight){
+      found.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+  markNow();
+  setInterval(markNow, 60000);
+
+  /* ───── 날씨 (12/6 서울) ───── */
+  var WX = {
+    0:['맑음','☀️'], 1:['대체로 맑음','🌤️'], 2:['구름 조금','⛅'], 3:['흐림','☁️'],
+    45:['안개','🌫️'], 48:['안개','🌫️'], 51:['약한 이슬비','🌦️'], 53:['이슬비','🌦️'], 55:['이슬비','🌦️'],
+    56:['어는 이슬비','🌧️'], 57:['어는 이슬비','🌧️'], 61:['약한 비','🌦️'], 63:['비','🌧️'], 65:['강한 비','🌧️'],
+    66:['어는 비','🌧️'], 67:['어는 비','🌧️'], 71:['약한 눈','🌨️'], 73:['눈','🌨️'], 75:['많은 눈','❄️'],
+    77:['싸락눈','🌨️'], 80:['소나기','🌦️'], 81:['소나기','🌧️'], 82:['강한 소나기','⛈️'],
+    85:['눈 소나기','🌨️'], 86:['눈 소나기','❄️'], 95:['뇌우','⛈️'], 96:['뇌우','⛈️'], 99:['뇌우','⛈️']
+  };
+  function wxLoad(){
+    var msg = $('#wxdesc');
+    if(!window.fetch){ msg.textContent = '출발 전 기상청 예보를 확인하세요'; return; }
+    var url = 'https://api.open-meteo.com/v1/forecast?latitude=37.5239&longitude=126.9803'
+      + '&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max'
+      + '&timezone=Asia%2FSeoul&start_date=' + TRIP_DAY + '&end_date=' + TRIP_DAY;
+    var done = false;
+    var timer = setTimeout(function(){ if(!done) fallback(); }, 7000);
+    function fallback(){
+      done = true;
+      $('#wxdesc').textContent = '아직 예보 범위 밖이거나 연결이 안 됩니다 — 출발 전 확인';
+      $('#wxtemp').textContent = '—';
+      $('#wxpop').textContent = '강수 —';
+      $('#wx .wxi').textContent = '🌤️';
+    }
+    fetch(url, { cache: 'no-store' }).then(function(r){ return r.json(); }).then(function(d){
+      if(done) return;
+      done = true; clearTimeout(timer);
+      if(!d || !d.daily || !d.daily.time || !d.daily.time.length){ fallback(); return; }
+      var c = d.daily.weather_code[0];
+      var w = WX[c] || ['예보','🌤️'];
+      var hi = Math.round(d.daily.temperature_2m_max[0]);
+      var lo = Math.round(d.daily.temperature_2m_min[0]);
+      var pop = d.daily.precipitation_probability_max ? d.daily.precipitation_probability_max[0] : null;
+      $('#wx .wxi').textContent = w[1];
+      $('#wxdesc').textContent = '서울 · ' + w[0] + ' · 최저 ' + lo + '° / 최고 ' + hi + '°';
+      $('#wxtemp').textContent = lo + '° ~ ' + hi + '°';
+      $('#wxpop').textContent = (pop === null || pop === undefined) ? '강수 —' : '강수 ' + pop + '%';
+    }).catch(function(){ if(!done){ done = true; clearTimeout(timer); } fallback(); });
+  }
+  wxLoad();
+
+  /* ───── 저녁 후보 선택 ───── */
+  var PICK_KEY = 'seoulMuseum1206.pick.v1';
+  function paintPick(id){
+    $$('#cands .cand').forEach(function(c){
+      var on = c.getAttribute('data-id') === id;
+      var p = c.querySelector('.pick');
+      if(p){ p.textContent = on ? '선택' : '미정'; p.classList.toggle('done', on); }
+    });
+    $$('.choice button').forEach(function(b){ b.classList.toggle('on', b.getAttribute('data-pick') === id); });
+  }
+  var saved = load(PICK_KEY);
+  if(saved) paintPick(saved);
+  $$('.choice button').forEach(function(b){
+    b.addEventListener('click', function(){
+      var id = b.getAttribute('data-pick');
+      var cur = load(PICK_KEY);
+      if(cur === id){ store(PICK_KEY, ''); paintPick(null); toast('선택을 지웠어요'); return; }
+      store(PICK_KEY, id); paintPick(id); toast('저녁 후보로 표시했어요');
+    });
+  });
+
+  /* ───── 체크리스트 ───── */
+  var CHK = [
+    { g:'출발 전', items:[
+      { id:'resv', t:'예약번호 300000060237 확인', s:'국중박 마이페이지 예약현황 캡처해 두기' },
+      { id:'car',  t:'아이오닉6 충전·타이어 확인', s:'겨울 주행이라 충전은 여유 있게' },
+      { id:'road', t:'출발 전 도로·날씨 확인', s:'07:15 출발, 2시간 15분 예상' },
+      { id:'dinner', t:'저녁 메뉴 정하기', s:'서리재 · 호우섬 · 크리스탈제이드 · 토끼정 · 아웃백 중' }
+    ]},
+    { g:'박물관', items:[
+      { id:'hall', t:'10:20까지 으뜸홀 안내데스크', s:'10분이 지나면 해설 참여 불가', warn:true },
+      { id:'shoe', t:'편한 신발', s:'09:30~15:30, 6시간 걷습니다' },
+      { id:'batt', t:'보조배터리', s:'사진·영상, 예약 확인까지' },
+      { id:'snack', t:'시윤이 간식·물', s:'해설 60분 사이 간단히' }
+    ]},
+    { g:'아이파크몰·귀가', items:[
+      { id:'receipt', t:'주차 정산용 영수증·차량번호 등록', s:'식당·매장 결제 때 차량번호 말하기' },
+      { id:'parking', t:'국중박 주차 무인정산', s:'환경친화차 50% 감면 자동 적용', warn:false },
+      { id:'coat', t:'겉옷·목도리', s:'주차장→건물 이동이 밖입니다' }
+    ]}
+  ];
+  var CHK_KEY = 'seoulMuseum1206.chk.v1';
+  var chkState = {};
+  (function(){
+    var raw = load(CHK_KEY);
+    if(raw){ try{ chkState = JSON.parse(raw) || {}; }catch(e){ chkState = {}; } }
+  })();
+  function totalItems(){ return CHK.reduce(function(a, g){ return a + g.items.length; }, 0); }
+  function paintChk(){
+    var done = 0, total = totalItems();
+    CHK.forEach(function(g){
+      g.items.forEach(function(it){ if(chkState[it.id]) done++; });
+    });
+    var pct = total ? Math.round(done / total * 100) : 0;
+    $('#chkDone').textContent = done;
+    $('#chkTotal').textContent = total;
+    $('#chkBar').style.width = pct + '%';
+    var msg = $('#chkMsg');
+    if(done === 0) msg.textContent = '하나씩 눌러 체크하세요. 이 브라우저에 저장됩니다.';
+    else if(done === total) msg.textContent = '준비 완료 — 12/6 아침만 남았습니다 🎉';
+    else msg.textContent = pct + '% 준비됐어요. 남은 항목 ' + (total - done) + '개.';
+    $$('.ck').forEach(function(el){
+      var on = !!chkState[el.getAttribute('data-chk')];
+      el.classList.toggle('on', on);
+      el.setAttribute('aria-pressed', on ? 'true' : 'false');
+      var box = el.querySelector('.box'); if(box) box.textContent = on ? '✓' : '';
+    });
+  }
+  function renderChk(){
+    var html = '';
+    CHK.forEach(function(g){
+      var cnt = g.items.filter(function(it){ return !!chkState[it.id]; }).length;
+      html += '<div class="cgroup"><h3>' + esc(g.g) + ' <span class="cnt">' + cnt + '/' + g.items.length + '</span></h3>';
+      g.items.forEach(function(it){
+        html += '<button type="button" class="ck' + (it.warn ? ' warnt' : '') + '" data-chk="' + esc(it.id) + '" aria-pressed="false">'
+          + '<span class="box"></span>'
+          + '<span class="tx"><b>' + esc(it.t) + '</b><span>' + esc(it.s) + '</span></span>'
+          + '</button>';
+      });
+      html += '</div>';
+    });
+    $('#chkGroups').innerHTML = html;
+    $$('.ck').forEach(function(el){
+      el.addEventListener('click', function(){
+        var id = el.getAttribute('data-chk');
+        if(chkState[id]) delete chkState[id]; else chkState[id] = 1;
+        store(CHK_KEY, JSON.stringify(chkState));
+        renderChk(); paintChk();
+      });
+    });
+    paintChk();
+  }
+  renderChk();
+
+  /* ───── 사진 크게 보기 ───── */
+  var lb = $('#lb');
+  function closeLb(){ lb.classList.remove('on'); lb.setAttribute('aria-hidden','true'); document.body.style.overflow = ''; }
+  $$('[data-img]').forEach(function(b){
+    b.addEventListener('click', function(e){
+      e.preventDefault(); e.stopPropagation();
+      lb.querySelector('img').src = b.getAttribute('data-img');
+      lb.querySelector('.cap').textContent = b.getAttribute('data-cap') || '';
+      lb.classList.add('on'); lb.setAttribute('aria-hidden','false');
+      document.body.style.overflow = 'hidden';
+    });
+  });
+  lb.querySelector('.x').addEventListener('click', closeLb);
+  lb.addEventListener('click', function(e){ if(e.target === lb) closeLb(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeLb(); });
+})();
+</script>
+</body>
+</html>
