@@ -220,6 +220,7 @@
   .menubox .mi .n{color:#22404A;font-weight:600;letter-spacing:-.025em;min-width:0}
   .menubox .mi .ld{flex:1 1 auto;min-width:8px;border-bottom:1px dotted #E0CFAA;transform:translateY(-2px)}
   .menubox .mi .p{flex:none;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:9.5px;font-weight:700;color:#8A5A16;white-space:nowrap;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+  .menubox .mp{margin:4px 0 0;font-size:10.5px;font-weight:800;color:#8A5A16;letter-spacing:-.025em;line-height:1.45}
   .menubox .ms{margin-top:5px;padding-top:5px;border-top:1px dashed #E6D5B8;text-align:right;font-size:10.5px;font-weight:800;color:#A65B14;letter-spacing:-.025em;line-height:1.4}
   .menubox .mf{margin-top:2px;text-align:right;font-size:8.5px;color:#A6906C;line-height:1.45;letter-spacing:-.015em}
 
@@ -1047,9 +1048,10 @@ var SPOTS = [
   { id:'d2-5', day:2, t:'11:30', kind:'food', tag:'점심', title:'냐고비엣 (Nhà Gỗ Việt)',
     sub:'25A Tô Hiến Thành · 르모어 바로 앞', addr:'25A Tô Hiến Thành, Nha Trang', addrVn:'Nhà Gỗ Viet (Nha Trang)',
     hours:'09:00–21:00', badge:'상우 님 지정', badgeType:'info',
-    note:'르모어 바로 앞이라 체크아웃 동선에 딱. 반쎄오는 직원분이 직접 싸 주신다. 12:35까지 마치고 짐 찾으러 복귀.',
-    menuList:{ items:[['반쎄오 (직원이 쌈 싸 줌)','85,000~155,000동'],['소고기 · 왕갈비 쌀국수','89,000동~'],['분짜 · 모닝글로리 볶음 · 볶음밥','']],
-      sum:'3인 약 35~40만 동 · 2만 원대', foot:'금액이 안 적힌 메뉴는 합계에 포함' },
+    note:'르모어 바로 앞이라 체크아웃 동선에 딱. 반쎄오는 직원분이 직접 싸 주신다. 12:35까지 마치고 짐 찾으러 복귀. 확정 주문은 쌀국수 · 반쎄오 · 분짜 · 모닝글로리 · 파인애플볶음밥 — 저녁 아미아나 BBQ 전이라 점심은 과하지 않게 가볍게. 현금 결제 권장(카드 결제 시 5% 수수료 가능성).',
+    menuList:{ pick:'확정 주문 — 쌀국수 · 반쎄오 · 분짜 · 모닝글로리 · 파인애플볶음밥',
+      items:[['반쎄오 (직원이 쌈 싸 줌)','85,000~155,000동'],['소고기 · 왕갈비 쌀국수','89,000동~'],['분짜 · 모닝글로리 · 파인애플볶음밥','']],
+      sum:'3인 약 35~40만 동 · 2만 원대', foot:'금액이 안 적힌 메뉴는 합계에 포함 · 카드 결제 시 5% 수수료 가능성 → 현금 권장' },
     q:'Nha Go Viet 25A To Hien Thanh Nha Trang', lat:12.240986, lng:109.192467 },
 
   { id:'d2-6', day:2, t:'12:40', kind:'move', tag:'이동', title:'르모어 짐 찾기 → 그랩 → 센스파',
@@ -1378,7 +1380,7 @@ var FOOD = [
   { d:2, time:'2/13 08:25', name:'CCCP 코코넛 커피 + 반미', vn:'22 Tô Hiến Thành', kind:'카페 · 아침',
     menu:'코코넛 커피, 근처 반미 포장', pl:'커피 1잔', pv:[40000,60000], pn:'반미는 별도', tip:'상우 님 지정. 2층 창가.', hours:'06:00–23:00', q:'CCCP Coffee 22 To Hien Thanh Nha Trang', lat:12.240015, lng:109.192156 },
   { d:2, time:'2/13 11:30', name:'냐고비엣 (Nhà Gỗ Việt)', vn:'25A Tô Hiến Thành', kind:'점심 · 베트남 가정식',
-    menu:'반쎄오(직원이 직접 쌈)·분짜·소고기·왕갈비 쌀국수·모닝글로리·볶음밥', pl:'3인', pv:[350000,400000], pn:'1인 약 2만 원대', tip:'르모어 바로 앞이라 체크아웃 동선에 딱. 반쎄오는 직원분이 직접 싸 주신다. 12:35까지 마무리.', hours:'09:00–21:00', q:'Nha Go Viet 25A To Hien Thanh Nha Trang', lat:12.240986, lng:109.192467 },
+    menu:'확정 주문 — 쌀국수 · 반쎄오 · 분짜 · 모닝글로리 · 파인애플볶음밥', pl:'3인', pv:[350000,400000], pn:'1인 약 2만 원대', tip:'르모어 바로 앞이라 체크아웃 동선에 딱. 반쎄오는 직원분이 직접 싸 주신다. 12:35까지 마무리. 저녁 아미아나 BBQ 전이라 과하지 않게 가볍게. 현금 결제 권장(카드 결제 시 5% 수수료 가능성).', hours:'09:00–21:00', q:'Nha Go Viet 25A To Hien Thanh Nha Trang', lat:12.240986, lng:109.192467 },
   { d:2, time:'2/13 18:30', name:'아미아나 토요일 BBQ 뷔페', vn:'아미아나 리조트 우든덱', kind:'저녁 · 뷔페 (확정 #972599)',
     menu:'성인 790,000++ / 아동 395,000++ 동 · 로컬 맥주·음료 무제한', pl:'3인', pv:[1250000,1310000], pn:'정가 1,975,000동++ (10.3만 원)에서 아미아나 크레딧 100만 동 차감', tip:'리조트 크레딧 100만 동을 여기서. 체크인 때 #972599로 바닷가 앞줄 요청.', hours:'화·토 17:00–21:00', q:'Amiana Resort Nha Trang', lat:12.295209, lng:109.233872 },
   { d:3, time:'2/14 12:30', name:'아미아나 풀바', vn:'리조트 메인풀 옆', kind:'점심 · 리조트',
@@ -1957,7 +1959,9 @@ function menuBox(m){
     var p = it[1] ? '<span class="ld"></span><span class="p">'+esc(it[1])+'</span>' : '';
     return '<div class="mi"><span class="n">'+esc(it[0])+'</span>'+p+'</div>';
   }).join('');
-  return '<div class="menubox"><div class="mh">추천 메뉴 · 예상 가격</div><div class="ml">'+rows+'</div>'
+  return '<div class="menubox"><div class="mh">추천 메뉴 · 예상 가격</div>'
+    + (m.pick? '<div class="mp">'+esc(m.pick)+'</div>' : '')
+    + '<div class="ml">'+rows+'</div>'
     + (m.sum? '<div class="ms">'+esc(m.sum)+'</div>' : '')
     + (m.foot? '<div class="mf">'+esc(m.foot)+'</div>' : '')+'</div>';
 }
