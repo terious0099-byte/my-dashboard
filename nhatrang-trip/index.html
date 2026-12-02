@@ -899,7 +899,7 @@
       <button class="x" id="costClose" aria-label="닫기">✕</button>
     </div>
     <div class="cform">
-      <label class="fld"><span>이름</span><input id="costName" type="text" placeholder="예: 유스파 마사지 3인" autocomplete="off"></label>
+      <label class="fld"><span>이름</span><input id="costName" type="text" placeholder="예: 머드스파 3인" autocomplete="off"></label>
       <div class="frow2">
         <label class="fld"><span>금액</span><input id="costAmt" type="text" inputmode="numeric" placeholder="0" autocomplete="off"></label>
         <label class="fld"><span>통화</span><select id="costCur"><option value="KRW">원 (KRW)</option><option value="VND">동 (VND)</option></select></label>
@@ -979,8 +979,8 @@ var MEMBERS = [
 
 var DAY = {
   1:{ date:'2/12 (금)', title:'출국 · 르모어 0.5박', color:'#C9412A', sub:'청주 19:30 → 깜란 22:30', short:'출국' },
-  2:{ date:'2/13 (토)', title:'시내 반일 → 유스파 → 아미아나 · BBQ', color:'#0E7490', sub:'담시장·Kissa·냐고비엣 → 13:15 유스파 픽업 → 14:55 체크인', short:'시내·아미아나' },
-  3:{ date:'2/14 (일)', title:'머드스파 · 동하이 씨푸드', color:'#0F766E', sub:'발렌타인데이 · 리조트 하루', short:'머드스파' },
+  2:{ date:'2/13 (토)', title:'시내 반일 → 아미아나 · 머드스파 & BBQ', color:'#0E7490', sub:'담시장·Kissa·냐고비엣 → 13:15 출발 → 14:00 체크인 → 17:00 머드스파', short:'시내·아미아나' },
+  3:{ date:'2/14 (일)', title:'아미아나 올데이 휴식 · 동하이 씨푸드', color:'#0F766E', sub:'발렌타인데이 · 리조트 하루 → 18:30 씨푸드', short:'리조트·씨푸드' },
   4:{ date:'2/15 (월)', title:'하얏트 이동 · 아오자이 & 포나가르', color:'#B45309', sub:'11:00 출발 → 아오자이 → 참 탑 → 14:40 반납 → 체크인', short:'이동·시내' },
   5:{ date:'2/16 (화)', title:'빈원더스 (평일)', color:'#7A5A92', sub:'케이블카 10:00 · 18:15 퇴장', short:'빈원더스' },
   6:{ date:'2/17 (수)', title:'귀국 · LCO · 그랜드 스파 & 조니스테이크 3호점', color:'#1C6E8F', sub:'마사지 16:00 → 조니스테이크 18:00 → 20:45 샌딩', short:'귀국' }
@@ -1035,51 +1035,49 @@ var SPOTS = [
     q:'CCCP Coffee 22 To Hien Thanh Nha Trang', lat:12.240015, lng:109.192156 },
 
   { id:'d2-3', day:2, t:'09:30', kind:'shop', tag:'시장', title:'담시장 (Chợ Đầm)',
-    sub:'09:30–10:35 · 소품·건과·커피', addr:'Đ. Phan Bội Châu, Nha Trang', addrVn:'Chợ Đầm',
+    sub:'09:30–10:40 · 소품·건과·커피', addr:'Đ. Phan Bội Châu, Nha Trang', addrVn:'Chợ Đầm',
     hours:'05:00–18:30', badge:'이번 여행 필수 코스', badgeType:'ok',
     note:'관광객 가격이 붙으니 흥정 필수(처음 부른 값의 60~70%부터). 커피·건망고·캐슈넛이 무난. 오전이 덜 덥고 사람도 적다.',
     q:'Dam Market Nha Trang', lat:12.254951, lng:109.191816 },
 
-  { id:'d2-4', day:2, t:'10:45', kind:'shop', tag:'소품', title:'Kissa 소품점',
-    sub:'11:15까지 · 르모어 도보 2분', addr:'1b Đ. Ngô Thời Nhiệm, Nha Trang', addrVn:'Kissa Souvenirs',
-    hours:'09:00–21:00', note:'리뷰 4.9(1,810). 시윤이 굿즈·엽서 사기 좋다. 2호점(7 Tô Hiến Thành)도 있다.',
+  { id:'d2-4', day:2, t:'10:50', kind:'shop', tag:'소품', title:'Kissa 소품점 · 르모어 근처 잡화점',
+    sub:'10:50–11:20 · 르모어 도보 2분', addr:'1b Đ. Ngô Thời Nhiệm, Nha Trang', addrVn:'Kissa Souvenirs',
+    hours:'09:00–21:00', note:'리뷰 4.9(1,810). 시윤이 굿즈·엽서 사기 좋다. 2호점(7 Tô Hiến Thành)도 있다. 남는 시간에는 르모어 주변 잡화점(문구·생활용품)을 천천히 둘러보고 11:20까지 호텔로 돌아온다 — 오늘 오전은 서두르지 않는다.',
     q:'Kissa Souvenirs Nha Trang', lat:12.240453, lng:109.191875, who:['siyoon'] },
 
   { id:'d2-5', day:2, t:'11:30', kind:'food', tag:'점심', title:'냐고비엣 (Nhà Gỗ Việt)',
     sub:'25A Tô Hiến Thành · 르모어 바로 앞', addr:'25A Tô Hiến Thành, Nha Trang', addrVn:'Nhà Gỗ Viet (Nha Trang)',
     hours:'09:00–21:00', badge:'상우 님 지정', badgeType:'info',
-    note:'르모어 바로 앞이라 체크아웃 동선에 딱. 반쎄오는 직원분이 직접 싸 주신다. 12:35까지 마치고 짐 찾으러 복귀. 확정 주문은 쌀국수 · 반쎄오 · 분짜 · 모닝글로리 · 파인애플볶음밥 — 저녁 아미아나 BBQ 전이라 점심은 과하지 않게 가볍게. 현금 결제 권장(카드 결제 시 5% 수수료 가능성).',
+    note:'르모어 바로 앞이라 체크아웃 동선에 딱. 반쎄오는 직원분이 직접 싸 주신다. 13:00까지 여유 있게 마치고 짐 찾으러 복귀. 확정 주문은 쌀국수 · 반쎄오 · 분짜 · 모닝글로리 · 파인애플볶음밥 — 저녁 아미아나 BBQ 전이라 점심은 과하지 않게 가볍게. 현금 결제 권장(카드 결제 시 5% 수수료 가능성).',
     menuList:{ pick:'확정 주문 — 쌀국수 · 반쎄오 · 분짜 · 모닝글로리 · 파인애플볶음밥',
       items:[['반쎄오 (직원이 쌈 싸 줌)','85,000~155,000동'],['소고기 · 왕갈비 쌀국수','89,000동~'],['분짜 · 모닝글로리 · 파인애플볶음밥','']],
       sum:'3인 약 35~40만 동 · 2만 원대', foot:'금액이 안 적힌 메뉴는 합계에 포함 · 카드 결제 시 5% 수수료 가능성 → 현금 권장' },
     q:'Nha Go Viet 25A To Hien Thanh Nha Trang', lat:12.240986, lng:109.192467 },
 
-  { id:'d2-6', day:2, t:'12:40', kind:'move', tag:'이동', title:'르모어 짐 찾기 → 7인승 그랩 → 아미아나',
-    sub:'약 15분 · 13:00 도착해 짐 보관', addr:'33A Tô Hiến Thành → Phạm Văn Đồng', addrVn:'LeMore Hotel → Amiana Resort Nha Trang',
-    note:'캐리어 3개라 7인승 그랩이 편하다. 르모어에서 아미아나까지 차로 약 15분 — 13:00에 도착해 프런트에 짐을 맡기고, 13:15 유스파 픽업을 로비에서 기다린다. 기사에게 Amiana Resort, Phạm Văn Đồng라고 말할 것.',
+  { id:'d2-6', day:2, t:'13:15', kind:'move', tag:'이동', title:'르모어 짐 찾기 → 7인승 그랩 → 아미아나',
+    sub:'13:15 출발 · 약 15분 · 14:00 정시 체크인', addr:'33A Tô Hiến Thành → Phạm Văn Đồng', addrVn:'LeMore Hotel → Amiana Resort Nha Trang',
+    note:'점심을 13:00까지 마치고 프런트에서 캐리어 3개를 찾아 7인승 그랩으로 출발한다. 르모어에서 아미아나까지 차로 약 15분 — 13:30~13:40 도착해 14:00 정시 체크인에 맞춘다. 기사에게 Amiana Resort, Phạm Văn Đồng라고 말할 것.',
     q:'Amiana Resort Nha Trang', lat:12.295209, lng:109.233872 },
 
-  { id:'d2-7', day:2, t:'13:15', kind:'spa', tag:'스파', title:'유스파 (U SPA) 90분 · 오션뷰',
-    sub:'13:15 무료 픽업 → 13:20~14:50 · 3인 + 시윤이 키즈', addr:'Đại lộ Phạm Văn Đồng, Bãi Tiên, Nha Trang', addrVn:'U SPA - 유스파',
-    hours:'10:00–22:00', badge:'카톡 `유스파` 로 픽드랍·오션뷰 룸 예약', badgeType:'warn',
-    menuList:{ items:[['전신 아로마 · 핫스톤 90분 × 2','카톡 문의'],['시윤이 키즈 마사지','카톡 문의'],['2인 이상 40% 할인','3인 적용 · 의무 팁 없음'],['아미아나 무료 픽업·드롭오프','13:15 / 14:55']],
-      sum:'3인 가격은 카톡 예약 때 확정', foot:'구글 4.8 · 한국어 소통 직원 · 키즈 가능' },
-    note:'아미아나에서 약 500m·차로 1~3분(바이띠엔). 카톡 `유스파`로 13:15 아미아나 무료 픽업과 14:55 드롭오프, 오션뷰 룸 3인 동시 마사지를 함께 요청한다. 시윤이는 키즈 마사지로 부모와 같은 방에서 받을 수 있는지 확인. 2인 이상 40% 할인 적용(의무 팁 없음). 14:55 드롭오프 후 바로 체크인해 15:00 티 아워에 맞춘다.',
-    q:'U SPA Nha Trang', lat:12.298892, lng:109.236433 },
-
-  { id:'d2-8', day:2, t:'14:55', kind:'stay', tag:'숙소', title:'아미아나 리조트 체크인 (2박)',
-    sub:'유스파 무료 드롭오프 → 14:55 체크인', addr:'Phạm Văn Đồng, Bắc Nha Trang', addrVn:'Amiana Resort Nha Trang',
+  { id:'d2-7', day:2, t:'14:00', kind:'stay', tag:'숙소', title:'아미아나 리조트 체크인 (2박)',
+    sub:'14:00 정시 체크인 · 티 아워 15:00', addr:'Phạm Văn Đồng, Bắc Nha Trang', addrVn:'Amiana Resort Nha Trang',
     badge:'숙소 확정', badgeType:'ok',
     confirm:{ no:'BBA26111521764955', name:'LEE SANGWOO', pax:'성인 2 · 아동 1',
-      when:'2/13(토) 14:55 ~ 2/15(월) 12:00 (2박) · 11:00 그랩 출발', plan:'Deluxe King Ocean View (Children Themed · 55㎡)',
+      when:'2/13(토) 14:00 ~ 2/15(월) 12:00 (2박) · 11:00 그랩 출발', plan:'Deluxe King Ocean View (Children Themed · 55㎡)',
       note:'공홈 예약 · 크레딧 1,000,000 VND · 12/30 결제' },
     note:'Amiana Deluxe Collection — 2022년 완공 신축 호텔동 55㎡. 킹베드 + 시윤이 전용 고정형 보트베드 1.1×2m(엑베 불가). 리조트 크레딧 1,000,000 VND 포함(미사용 환불 불가), 매일 티 아워 15:00~16:00, 시내 무료 셔틀(예약제 11:00·15:00 / 11:25·15:25). 어린이 테마룸은 1~4층에 29실뿐이라 체크인할 때 3~4층 오션뷰 배정을 한 번 더 요청한다.',
     q:'Amiana Resort Nha Trang', lat:12.295209, lng:109.233872, who:['sangwoo','siyoon'] },
 
-  { id:'d2-9', day:2, t:'15:00', kind:'stay', tag:'리조트', title:'티 아워 · 수영장',
-    sub:'티 아워 15:00–16:00 · 수영장 18:30 마감', addr:'아미아나 리조트 내', addrVn:'Amiana Resort',
-    note:'신관 1층 키즈카페·편의점, 미온수풀이 후기에서 장점으로 꼽힌 곳. 해가 있을 때 물놀이하고 18:30 수영장 마감 전까지.',
+  { id:'d2-8', day:2, t:'14:20', kind:'stay', tag:'리조트', title:'티 아워 · 수영장 · 라군 산책',
+    sub:'체크인 후 짐 풀고 · 티 아워 15:00–16:00', addr:'아미아나 리조트 내', addrVn:'Amiana Resort',
+    note:'짐을 풀고 라군 쪽을 천천히 산책한 뒤 15:00 티 아워. 신관 1층 키즈카페·편의점, 미온수풀이 후기에서 장점으로 꼽힌 곳 — 해가 있을 때 물놀이하고 17:00 머드스파 전에 몸을 데운다.',
     q:'Amiana Resort Nha Trang', lat:12.295209, lng:109.233872, who:['siyoon'] },
+
+  { id:'d2-9', day:2, t:'17:00', kind:'spa', tag:'머드스파', title:'프라이빗 머드스파',
+    sub:'17:00~18:20 · 3인 프라이빗 · 리조트 크레딧', addr:'아미아나 리조트 내 머드스파', addrVn:'Amiana Mud Spa',
+    badge:'12/14 10:00 예약 접수 시작 (이용일 2개월 전)', badgeType:'warn',
+    note:'스파팀 회신: 이용일 2개월 전부터 접수 — 2026-12-14 10:00 알림이 등록돼 있다. 2/13(토) 17:00 3인 프라이빗으로 신청한다. 리조트 크레딧 100만 동 차감 가능. 90분 코스로 18:20에 마치고 바로 우든덱 BBQ(#972599, 18:30)로 이동한다.',
+    q:'Amiana Resort Nha Trang', lat:12.295209, lng:109.233872 },
 
   { id:'d2-10', day:2, t:'18:30', kind:'food', tag:'저녁', title:'아미아나 토요일 BBQ 뷔페',
     sub:'리조트 우든덱 · 라이브 밴드', addr:'아미아나 리조트 내 (해변 앞 우든덱)', addrVn:'Amiana Resort BBQ',
@@ -1098,22 +1096,21 @@ var SPOTS = [
     q:'Amiana Resort Nha Trang', lat:12.295209, lng:109.233872 },
 
   /* ---------------- DAY 3 · 2/14 (일) ---------------- */
-  { id:'d3-1', day:3, t:'09:30', kind:'sight', tag:'오전', title:'라군 스노클링 · 키즈클럽',
-    sub:'리조트 내 라군풀·키즈클럽', addr:'아미아나 리조트 내', addrVn:'Amiana Lagoon Pool',
-    note:'라군풀은 16세 이상 구역과 패밀리 구역이 나뉜다. 스노클링 장비는 리조트 대여 여부 체크인 때 확인.',
+  { id:'d3-1', day:3, t:'08:00', kind:'food', tag:'조식', title:'아미아나 조식 뷔페',
+    sub:'리조트 레스토랑 · 06:30–10:30', addr:'아미아나 리조트 내', addrVn:'Amiana Resort Restaurant',
+    note:'오늘은 일정 없이 리조트에서 하루를 보낸다 — 천천히 먹고 라군으로. 시윤이 조식은 만 8~11세 약관으로 별도(312,000동/박) 현장 결제.',
     q:'Amiana Resort Nha Trang', lat:12.295209, lng:109.233872, who:['siyoon'] },
 
-  { id:'d3-2', day:3, t:'12:30', kind:'food', tag:'점심', title:'아미아나 풀바 점심',
-    sub:'메인풀 옆 풀바 (또는 룸 배달)', addr:'아미아나 리조트 내', addrVn:'Amiana Pool Bar',
-    note:'오후 머드스파 전에 가볍게. 크레딧 사용처.',
+  { id:'d3-2', day:3, t:'09:30', kind:'sight', tag:'오전', title:'라군 스노클링 · 해수풀 · 인피니티풀',
+    sub:'09:30–12:30 · 라군풀 → 해수풀 → 인피니티풀', addr:'아미아나 리조트 내', addrVn:'Amiana Lagoon Pool',
+    note:'라군풀은 16세 이상 구역과 패밀리 구역이 나뉜다. 스노클링 장비는 리조트 대여 여부를 체크인 때 확인. 2월 물이 차게 느껴지니 보온 래쉬가드를 입고 가장 따뜻한 오전~낮에 물놀이를 몰아서 한다.',
+    q:'Amiana Resort Nha Trang', lat:12.295209, lng:109.233872, who:['siyoon'] },
+
+  { id:'d3-3', day:3, t:'12:30', kind:'food', tag:'점심', title:'아미아나 풀바 점심 · 키즈클럽',
+    sub:'메인풀 옆 풀바(또는 룸 배달) → 14:00 키즈클럽', addr:'아미아나 리조트 내', addrVn:'Amiana Pool Bar',
+    note:'풀에서 바로 먹는 가벼운 점심. 리조트 크레딧 사용처. 오후엔 시윤이를 키즈클럽에 맡기고 부모는 인피니티풀에서 쉰다 — 오늘은 아미아나를 오롯이 즐기는 하루.',
     menuList:{ items:[['버거 · 피자 · 파스타'],['쌀국수'],['음료 · 맥주']],
       sum:'3인 약 4~6만 원', foot:'리조트 다이닝 · 룸 배달 가능 · 크레딧 차감' },
-    q:'Amiana Resort Nha Trang', lat:12.295209, lng:109.233872 },
-
-  { id:'d3-3', day:3, t:'16:00', kind:'spa', tag:'머드스파', title:'프라이빗 머드스파',
-    sub:'리조트 내 · 3인 프라이빗', addr:'아미아나 리조트 내 머드스파', addrVn:'Amiana Mud Spa',
-    badge:'12/14 10:00 예약 접수 시작 (이용일 2개월 전)', badgeType:'warn',
-    note:'스파팀 회신: 이용일 2개월 전부터 접수. 2026-12-14 10:00 알림이 등록돼 있다. 예약 확정 후 18:00 그랩 시간 조정.',
     q:'Amiana Resort Nha Trang', lat:12.295209, lng:109.233872 },
 
   { id:'d3-4', day:3, t:'18:00', kind:'move', tag:'이동', title:'그랩으로 시내 이동',
@@ -1126,12 +1123,12 @@ var SPOTS = [
     hours:'11:00–23:00', badge:'나트랑 도깨비 10% 할인', badgeType:'info',
     menuList:{ items:[['버터 · 갈릭 랍스터','싯가'],['갈릭 새우 · 조개류','싯가'],['모닝글로리 · 해산물 볶음밥 · 음료','']],
       sum:'3인 약 9~13만 원', foot:'랍스터는 싯가 — 주문 전 중량·가격 확인' },
-    note:'랍스터·새우·조개 위주로 주문. 2·3층은 에어컨석. 결제 전 도깨비 제휴 할인 적용 확인.',
+    note:'랍스터·새우·조개 위주로 주문. 2·3층은 에어컨석. 당일 낮에 전화로 3인 자리를 미리 잡아 두고 18:30 입장. 결제 전 도깨비 제휴 할인 적용 확인.',
     q:'Nha Hang Hai San Dong Hai Nha Trang', lat:12.239354, lng:109.192162 },
 
-  { id:'d3-6', day:3, t:'20:15', kind:'stay', tag:'복귀', title:'리조트 복귀 · 오션바',
+  { id:'d3-6', day:3, t:'20:30', kind:'stay', tag:'복귀', title:'리조트 복귀 · 오션바/휴식',
     sub:'오션바 22:00 · 풀바 23:00', addr:'아미아나 리조트 내', addrVn:'Amiana Resort',
-    note:'늦게까지 열려 있어 아이 재운 뒤 한 잔 가능.',
+    note:'20:30 그랩으로 복귀해 오션바에서 한 잔 또는 방에서 휴식. 아이 재운 뒤 늦게까지 열려 있어 편하다.',
     q:'Amiana Resort Nha Trang', lat:12.295209, lng:109.233872 },
 
   /* ---------------- DAY 4 · 2/15 (월) ---------------- */
@@ -1385,9 +1382,9 @@ var PHOTO = {
 var SPOT_IMG = {
   'd1-2':'cjj-airport',
   'd1-4':'cxr-airport', 'd1-5':'cxr-airport', 'd1-6':'nha-trang-city',
-  'd2-2':'coconut-coffee', 'd2-3':'dam-market', 'd2-5':'nha-go-viet', 'd2-7':'spa-room', 'd2-8':'amiana-resort', 'd2-9':'nha-trang-bay',
+  'd2-2':'coconut-coffee', 'd2-3':'dam-market', 'd2-5':'nha-go-viet', 'd2-7':'amiana-resort', 'd2-8':'nha-trang-bay', 'd2-9':'amiana-mud-spa',
   'd2-10':'amiana-bbq', 'd2-11':'amiana-ocean-bar',
-  'd3-1':'nha-trang-bay', 'd3-2':'amiana-pool-bar', 'd3-3':'amiana-mud-spa', 'd3-5':'seafood',
+  'd3-1':'amiana-resort', 'd3-2':'nha-trang-bay', 'd3-3':'amiana-pool-bar', 'd3-5':'seafood',
   'd4-3':'la-nha', 'd4-4':'ao-dai', 'd4-5':'po-nagar', 'd4-7':'nha-trang-beach', 'd4-9':'samgyeopsal', 'd4-10':'lotte-mart', 'd4-11':'cyclo', 'd4-12':'night-market',
   'd5-2':'vinpearl-cable', 'd5-3':'vinwonders', 'd5-5':'aquarium-tunnel', 'd5-7':'sky-wheel', 'd5-8':'lala-seafood', 'd5-9':'night-market',
   'd6-4':'pizza-4ps', 'd6-8':'spa-room', 'd6-9':'johnny-steak',
@@ -1400,11 +1397,11 @@ var FOOD = [
   { d:2, time:'2/13 08:25', name:'CCCP 코코넛 커피 + 반미', vn:'22 Tô Hiến Thành', kind:'카페 · 아침',
     menu:'코코넛 커피, 근처 반미 포장', pl:'커피 1잔', pv:[40000,60000], pn:'반미는 별도', tip:'상우 님 지정. 2층 창가.', hours:'06:00–23:00', q:'CCCP Coffee 22 To Hien Thanh Nha Trang', lat:12.240015, lng:109.192156 },
   { d:2, time:'2/13 11:30', name:'냐고비엣 (Nhà Gỗ Việt)', vn:'25A Tô Hiến Thành', kind:'점심 · 베트남 가정식',
-    menu:'확정 주문 — 쌀국수 · 반쎄오 · 분짜 · 모닝글로리 · 파인애플볶음밥', pl:'3인', pv:[350000,400000], pn:'1인 약 2만 원대', tip:'르모어 바로 앞이라 체크아웃 동선에 딱. 반쎄오는 직원분이 직접 싸 주신다. 12:35까지 마무리. 저녁 아미아나 BBQ 전이라 과하지 않게 가볍게. 현금 결제 권장(카드 결제 시 5% 수수료 가능성).', hours:'09:00–21:00', q:'Nha Go Viet 25A To Hien Thanh Nha Trang', lat:12.240986, lng:109.192467 },
+    menu:'확정 주문 — 쌀국수 · 반쎄오 · 분짜 · 모닝글로리 · 파인애플볶음밥', pl:'3인', pv:[350000,400000], pn:'1인 약 2만 원대', tip:'르모어 바로 앞이라 체크아웃 동선에 딱. 반쎄오는 직원분이 직접 싸 주신다. 13:00까지 마무리 → 짐 찾고 13:15 그랩. 저녁 아미아나 BBQ 전이라 과하지 않게 가볍게. 현금 결제 권장(카드 결제 시 5% 수수료 가능성).', hours:'09:00–21:00', q:'Nha Go Viet 25A To Hien Thanh Nha Trang', lat:12.240986, lng:109.192467 },
   { d:2, time:'2/13 18:30', name:'아미아나 토요일 BBQ 뷔페', vn:'아미아나 리조트 우든덱', kind:'저녁 · 뷔페 (확정 #972599)',
     menu:'성인 790,000++ / 아동 395,000++ 동 · 로컬 맥주·음료 무제한', pl:'3인', pv:[1250000,1310000], pn:'정가 1,975,000동++ (10.3만 원)에서 아미아나 크레딧 100만 동 차감', tip:'리조트 크레딧 100만 동을 여기서. 체크인 때 #972599로 바닷가 앞줄 요청.', hours:'화·토 17:00–21:00', q:'Amiana Resort Nha Trang', lat:12.295209, lng:109.233872 },
   { d:3, time:'2/14 12:30', name:'아미아나 풀바', vn:'리조트 메인풀 옆', kind:'점심 · 리조트',
-    menu:'버거·피자·파스타·쌀국수·음료 (또는 룸 배달)', pl:'3인', pv:[770000,1150000], pn:'리조트 크레딧 사용', tip:'머드스파 전에 가볍게. 과식하면 스파가 힘들다.', hours:'리조트 운영시간', q:'Amiana Resort Nha Trang', lat:12.295209, lng:109.233872 },
+    menu:'버거·피자·파스타·쌀국수·음료 (또는 룸 배달)', pl:'3인', pv:[770000,1150000], pn:'리조트 크레딧 사용', tip:'머드스파는 토요일로 옮겼으니 오후는 풀에서 여유롭게. 키즈클럽 맡기고 부모는 인피니티풀.', hours:'리조트 운영시간', q:'Amiana Resort Nha Trang', lat:12.295209, lng:109.233872 },
   { d:3, time:'2/14 18:30', name:'동하이 씨푸드 (Đông Hải)', vn:'24 Tô Hiến Thành', kind:'저녁 · 해산물',
     menu:'버터·갈릭 랍스터·새우·조개 · 모닝글로리·해산물 볶음밥', pl:'3인', pv:[1730000,2500000], pn:'랍스터 싯가', tip:'2·3층 에어컨석. 결제 전 제휴 할인 적용 확인.', hours:'11:00–23:00', q:'Nha Hang Hai San Dong Hai Nha Trang', lat:12.239354, lng:109.192162 },
   { d:4, time:'2/15 11:30', name:'라냐 (Là Nhà)', vn:'102 Hồng Bàng', kind:'점심 · 베트남 가정식',
@@ -1438,10 +1435,8 @@ var FOOD_RES = [
 
 /* ---------------- SPA ---------------- */
 var SPA = [
-  { time:'2/13 13:15', name:'유스파 (U SPA) 90분', vn:'Đại lộ Phạm Văn Đồng, Bãi Tiên', kind:'오션뷰 마사지 · 3인 (시윤이 키즈 마사지)',
-    price:'가격 미확인 · 카톡 문의(2인 이상 40%)', tip:'카톡 `유스파` 사전 예약 필수. 13:15 아미아나 무료 픽업 → 13:20~14:50 90분 → 14:55 드롭오프·체크인. 오션뷰 룸 3인 동시·키즈 마사지 여부를 함께 확인.', hours:'10:00–22:00', badge:'카톡 예약 · 무료 픽드랍', q:'U SPA Nha Trang', lat:12.298892, lng:109.236433 },
-  { time:'2/14 16:00', name:'아미아나 프라이빗 머드스파', vn:'아미아나 리조트 내', kind:'머드스파 · 3인 프라이빗',
-    price:'가격 미확인 (리조트 문의)', tip:'이용일 2개월 전부터 접수 → 12/14 10:00 알림 등록. 예약 후 18:00 그랩 시간 조정.', hours:'리조트 운영', badge:'12/14 예약 오픈', q:'Amiana Resort Nha Trang', lat:12.295209, lng:109.233872 },
+  { time:'2/13 17:00', name:'아미아나 프라이빗 머드스파', vn:'아미아나 리조트 내', kind:'머드스파 · 3인 프라이빗',
+    price:'가격 미확인 (리조트 문의)', tip:'이용일 2개월 전부터 접수 → 12/14 10:00 알림 등록. 2/13(토) 17:00 3인 프라이빗으로 신청. 18:20 종료 후 바로 18:30 BBQ로 이동.', hours:'리조트 운영', badge:'12/14 예약 오픈', q:'Amiana Resort Nha Trang', lat:12.295209, lng:109.233872 },
   { time:'2/15 17:15', name:'카사스파 & 네일 (CASA SPA & NAIL)', vn:'9 mới Hùng Vương, Lộc Thọ', kind:'키즈 네일·마사지 + 부모 아로마 90분',
     price:'아로마 90분 56만 동 · 도깨비 10% → 50.4만 동/인 (팁 별도)', tip:'카톡(casaspa) 사전 예약 필수 — 워크인 어려움. 하얏트 도보 200m(2분) · 왕뚜껑 그랩 4분(1.1km). 팁은 계산서에 포함(60분 $2 · 90분 $3). 시윤이 키즈 네일·키즈 마사지 메뉴 가격은 예약할 때 함께 확인.', hours:'10:00–22:00', badge:'카톡 예약 필수', q:'CASA SPA & NAIL 9 Hung Vuong Nha Trang', lat:12.2411532, lng:109.1949442 },
   { time:'2/17 16:00', name:'나트랑 그랜드 스파 90분', vn:'36 Hùng Vương, Lộc Thọ', kind:'황제·아로마·핫스톤 · 키즈 마사지 · 프라이빗룸',
@@ -1450,7 +1445,6 @@ var SPA = [
 
 /* ---------------- 예산 탭 — 스파 예약·혜택 (SPA 배열 순서) ---------------- */
 var SPA_RES = [
-  { t:'카톡 예약 · 픽드랍', k:'warn', b:'아미아나 13:15 무료 픽업 · 14:55 드롭오프 · 오션뷰 룸 3인 + 시윤이 키즈 마사지 · 2인 이상 40% 할인 · 90분 가격은 카톡 문의' },
   { t:'12/14 예약 오픈', k:'warn', b:'머드스파 + 마사지 기준 · 리조트 크레딧 100만 동 차감 가능', pv:[2500000,3000000] },
   { t:'카톡 예약 필수', k:'warn', b:'성인 2인 아로마 90분 도깨비 10% 504,000동씩 + 시윤이 키즈 네일·마사지 · 팁(60분 $2 · 90분 $3)은 계산서에 포함', p:'성인 2인 1,008,000동 + 키즈 메뉴(카톡 확인)' },
   { t:'카톡 예약 필수', k:'warn', b:'트립온 40% 적용가 — 황제 90분 576,000동 · 아로마/핫스톤 504,000~522,000동 · 키즈 384,000동 (팁 자율)', pv:[1540000,1730000] }
@@ -1458,8 +1452,8 @@ var SPA_RES = [
 
 /* ---------------- SHOP ---------------- */
 var SHOP = [
-  { name:'담시장 (Chợ Đầm)', vn:'Đ. Phan Bội Châu', kind:'시장 · 커피·건과·소품', tip:'흥정 필수(첫 값의 60~70%부터). 2/13 09:30–10:35.', hours:'05:00–18:30', q:'Dam Market Nha Trang', lat:12.254951, lng:109.191816 },
-  { name:'Kissa 소품점', vn:'1B Ngô Thời Nhiệm / 7 Tô Hiến Thành', kind:'기념품·굿즈', tip:'리뷰 4.9(1,810). 시윤이 굿즈. 2/13·2/17 두 번 지나감.', hours:'09:00–21:00', q:'Kissa Souvenirs Nha Trang', lat:12.240453, lng:109.191875 },
+  { name:'담시장 (Chợ Đầm)', vn:'Đ. Phan Bội Châu', kind:'시장 · 커피·건과·소품', tip:'흥정 필수(첫 값의 60~70%부터). 2/13 09:30–10:40.', hours:'05:00–18:30', q:'Dam Market Nha Trang', lat:12.254951, lng:109.191816 },
+  { name:'Kissa 소품점', vn:'1B Ngô Thời Nhiệm / 7 Tô Hiến Thành', kind:'기념품·굿즈', tip:'리뷰 4.9(1,810). 시윤이 굿즈. 2/13 10:50 · 르모어 근처 잡화점까지 함께.', hours:'09:00–21:00', q:'Kissa Souvenirs Nha Trang', lat:12.240453, lng:109.191875 },
   { name:'롯데마트 골드코스트', vn:'Gold Coast 3·4층', kind:'마트 · 커피·라면·과자', tip:'2/15 20:15. 무거운 짐은 마지막 날로.', hours:'08:30–22:00', q:'Lotte Mart Nha Trang Gold Coast', lat:12.248145, lng:109.194861 },
   { name:'Central Market', vn:'137 Huỳnh Thúc Kháng', kind:'시장 · 기념품', tip:'2/17 13:30 쇼핑 동선 첫 곳.', hours:'09:00–21:00', q:'Central Market Nha Trang', lat:12.242057, lng:109.191827 },
   { name:'Nha Trang Memory', vn:'03 Ngô Gia Tự', kind:'기념품·엽서', tip:'2/17 쇼핑 동선. 포장이 예쁘다.', hours:'09:00–21:00', q:'NHA TRANG MEMORY Gift and Souvenirs', lat:12.244493, lng:109.191427 },
@@ -1484,7 +1478,6 @@ var PERKS = [
   { ic:'🏨', t:'아미아나 크레딧 1,000,000 VND', d:'프로모 코드 AMIANA 혜택. 미사용분 환불 불가 — BBQ 뷔페·머드스파·풀바에서 소진하면 현금 지출이 그만큼 줄어듭니다.' },
   { ic:'🎟️', t:'트립온 제휴스파 40% 할인권', d:'하얏트 예약 혜택. 라운지스파·그랜드 스파 사용 가능. 1인 1매·유효기간·사전 예약 조건을 예약 전에 확인.' },
   { ic:'🚗', t:'그랩(Grab) [혜택] 탭 · 하얏트 제휴 할인', d:'하얏트 리젠시 나트랑 제휴 할인으로 횟수 제한 없이 적용됩니다. 2/15~17 하얏트 체류 중 시내 이동은 결제 전에 그랩 앱 [혜택] 탭에서 쿠폰을 먼저 확인·적용하세요.' },
-  { ic:'💆', t:'유스파 2인 이상 40% 할인 · 무료 픽드랍', d:'3인이 함께라 40% 할인이 그대로 적용됩니다(의무 팁 없음). 아미아나 무료 픽업·드롭오프가 있어 이동비가 들지 않고, 전신 아로마·핫스톤 60/90/120분 코스와 키즈 마사지가 있습니다.' },
   { ic:'👺', t:'나트랑 도깨비 10% 할인', d:'동하이 씨푸드 · 라라씨푸드(회원 등급 무관 10%) · 2/15 카사스파 & 네일 등 제휴. 결제 전에 제휴 여부를 먼저 말하면 적용됩니다.' },
   { ic:'💵', t:'라라씨푸드 현금 결제', d:'도깨비 10%는 적용되지만 카드로 계산하면 3% 수수료가 붙습니다 — 동화 현금이 낫습니다.' },
   { ic:'💳', t:'삼성 iD EV 해외 1% 결제일할인', d:'전월 실적·한도 조건 없이 해외 가맹점 1% 할인. 마스터 1% + 삼성 0.2% 수수료에 1%가 돌아와 실질 수수료 0.2% — 해외겸용(마스터) 카드로 결제하면 됩니다.' },
@@ -1509,7 +1502,7 @@ var DEFAULT_COSTS = [
   { id:'c-lemore',  ic:'🛏️', name:'르모어 0.5박',   amt:70000,   cur:'KRW', cat:'stay', pay:'local', memo:'예약 내역 확인 전 추정 (6~8만)' },
   { id:'c-food',    ic:'🍽️', name:'식사 5일',      amt:522000,  cur:'KRW', cat:'food', pay:'local', memo:'아미아나 100만 동 크레딧 차감 후 · 50~57만' },
   { id:'c-pickup',  ic:'🚐', name:'공항 픽업',      amt:19000,   cur:'KRW', cat:'etc',  pay:'pre',   memo:'2/12 23:15~23:45 · 약 1.8~2만 원' },
-  { id:'c-spa',     ic:'💆', name:'스파 · 마사지 (4곳)', amt:360000, cur:'KRW', cat:'spa',  pay:'local', memo:'유스파·아미아나 머드스파·카사스파·그랜드스파 4곳 3인 합계' },
+  { id:'c-spa',     ic:'💆', name:'스파 · 마사지 (3곳)', amt:360000, cur:'KRW', cat:'spa',  pay:'local', memo:'아미아나 머드스파·카사스파·그랜드스파 3곳 3인 합계' },
   { id:'c-vin',     ic:'🎡', name:'빈원더스 · 교통 (투어·그랩)', amt:250000, cur:'KRW', cat:'tour', pay:'local', memo:'빈원더스 3인 약 15만 + 포나가르 + 공항·시내 그랩·시클로 약 10만' },
   { id:'c-shop',    ic:'🛍️', name:'쇼핑 · 기념품', amt:300000, cur:'KRW', cat:'shop', pay:'local', memo:'담시장·Kissa·롯데마트·센트럴마켓·4U마트 쇼핑 예산' }
 ];
@@ -1531,7 +1524,7 @@ var EXTRAS = {
 
 /* ---------------- PREP ---------------- */
 var STEPS = [
-  { d:'12/14', t:'10:00 아미아나 머드스파 예약 접수', s:'이용일(2/14) 2개월 전부터 접수. 알림 등록됨 — 3인 프라이빗으로 신청하고 확정되면 2/14 18:00 그랩 시간 조정.' },
+  { d:'12/14', t:'10:00 아미아나 머드스파 예약 접수', s:'이용일 2개월 전부터 접수. 2/13(토) 17:00 3인 프라이빗으로 신청. 알림 등록됨 — 확정되면 18:30 BBQ 전에 끝나도록 시간만 확인.' },
   { d:'12/27', t:'10:00 아미아나 무료취소 마감 확인', s:'12/30 결제 전 마지막 점검일. 알림 등록됨. 이 날까지는 위약금 없이 취소 가능.' },
   { d:'12/30', t:'아미아나 삼성카드 선결제', s:'11,340,000 VND(589,500원) 자동 결제. 등록 카드 실물을 체크인 때 지참해야 하므로 챙길 카드 고정.' },
   { d:'~1/31', t:'트립온 40% 쿠폰 조건 · 마사지 예약', s:'1인 1매·유효기간·사전 예약 여부 확인 후 2/17 그랜드 스파(16:00~17:30 90분) 예약.' },
@@ -1625,7 +1618,6 @@ var OPEN = [
   { ic:'🛏️', t:'르모어 조식·무료취소 기한 확인', d:'숙소는 확정. 결제액·조식 포함 여부·무료취소 기한만 예약 내역에서 확인하면 된다.' },
   { ic:'✈️', t:'RF558 일반 B석 선점 여부', d:'15열 이후 3인 27,000원. 야간 비행이라 창가·복도 배치를 미리 잡을지 결정.' },
   { ic:'🎢', t:'빈원더스 티켓 구매 시점', d:'케이블카+원더스 통합권. 2/16 평일 — 온라인 사전 구매가 조금 싸지만 날씨 변수.' },
-  { ic:'💆', t:'유스파 카톡 예약 · 픽드랍', d:'2/13 13:15 아미아나 무료 픽업 → 13:20~14:50 90분 3인(시윤이 키즈 마사지) → 14:55 드롭오프. 카톡 `유스파`로 오션뷰 룸·픽드랍·2인 이상 40% 할인을 함께 확인. 시내 픽업이 어려우면 아미아나 픽업으로.' },
   { ic:'💆', t:'카사스파 & 네일 카톡 예약', d:'2/15 17:15 3인(성인2 아로마 90분 + 시윤이 키즈 네일·마사지). 카톡 casaspa로 사전 예약 필수 — 워크인은 어렵습니다. 나트랑도깨비 10% 할인 제휴를 말하고 키즈 메뉴 가격·팁(60분 $2 · 90분 $3, 계산서 포함)을 함께 확인. 하얏트 도보 200m(2분), 끝나면 왕뚜껑까지 그랩 4분(1.1km).' }
 ];
 
@@ -1647,10 +1639,13 @@ function load(){
     }
   }catch(e){}
   if(!d.costs) d.costs = DEFAULT_COSTS.map(function(c){ return { id:c.id, ic:c.ic, name:c.name, amt:c.amt, cur:c.cur, cat:c.cat, pay:c.pay, memo:c.memo }; });
-  /* 2/13 스파를 센스파 → 유스파로 되돌리고 2/15 스파를 Tyni → 카사스파로 바꾼 뒤, 기기에 저장된 예산 메모의 옛 이름만 교체 */
-  d.costs.forEach(function(c){ if(c && c.id === 'c-spa' && c.memo){
-    if(c.memo.indexOf('센스파') >= 0) c.memo = c.memo.split('센스파').join('유스파');
-    if(c.memo.indexOf('Tyni') >= 0) c.memo = c.memo.split('Tyni').join('카사스파');
+  /* 2/13 스파를 아예 빼고 머드스파를 2/13 17:00으로 옮긴 뒤, 기기에 저장된 예산 메모의 옛 이름만 교체 */
+  d.costs.forEach(function(c){ if(c && c.id === 'c-spa'){
+    if(c.name && c.name.indexOf('4곳') >= 0) c.name = c.name.split('4곳').join('3곳');
+    if(c.memo && (c.memo.indexOf('유스파') >= 0 || c.memo.indexOf('4곳') >= 0 || c.memo.indexOf('센스파') >= 0)){
+      c.memo = '아미아나 머드스파·카사스파·그랜드스파 3곳 3인 합계';
+    }
+    if(c.memo && c.memo.indexOf('Tyni') >= 0) c.memo = c.memo.split('Tyni').join('카사스파');
   } });
   /* 체크 항목 id 변경분(tyni → casa)을 옮겨 준다 */
   if(d.checks && d.checks.tyni !== undefined){ if(d.checks.casa === undefined && d.checks.tyni) d.checks.casa = d.checks.tyni; delete d.checks.tyni; }
@@ -2456,9 +2451,9 @@ function renderBudget(){
     + FOOD.map(mealCard).join('')
     + '<p class="footnote">가격은 2026-11 확인 시세입니다. 동화는 현장 결제 기준이고 원화는 <b>1만 동 = ₩'+num(rate * 10000)+'</b>(환율 탭 실시간 환율)로 환산했습니다. <b>++</b>는 세금·봉사료 별도입니다. 나머지 9곳은 예약 없이 들르는 곳이라 시간만 맞춰 가면 됩니다.</p>';
 
-  html += '<div class="sec"><h2>💆 마사지·스파 예약 확인 &amp; 비용</h2><span>4곳 · 예약 진행 중</span></div>'
+  html += '<div class="sec"><h2>💆 마사지·스파 예약 확인 &amp; 비용</h2><span>3곳 · 예약 진행 중</span></div>'
     + '<div class="sumline">'
-    +   '<div class="sl"><b>예약 끝난 곳 0곳</b><i>12/14 머드스파 → 1/31 트립온 쿠폰 조건 → 2/10 그랜드 스파·유스파 카톡 순서로 마무리하면 됩니다.</i></div>'
+    +   '<div class="sl"><b>예약 끝난 곳 0곳</b><i>12/14 머드스파(2/13 17:00) → 1/31 트립온 쿠폰 조건 → 2/10 그랜드 스파·카사스파 카톡 순서로 마무리하면 됩니다.</i></div>'
     +   '<div class="sv">36만 원<em>약 '+num(vndOfKrw(360000)/10000)+'만 동 · 배정</em></div>'
     + '</div>'
     + SPA.map(spaCard).join('')
