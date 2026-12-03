@@ -3305,7 +3305,9 @@ function trMakeWorker(){
       else if(m.status === 'recognizing text') trStage('사진에서 글자를 읽는 중…', 86 + p * 0.14);
     }
   }).then(function(w){
-    TR.worker = w; TR.loading = null; return w;
+    TR.worker = w; TR.loading = null;
+    try{ w.setParameters({ preserve_interword_spaces: '1' }); }catch(_){}
+    return w;
   });
 }
 /* OCR 텍스트 → 메뉴/문장 카드 */
