@@ -1661,6 +1661,10 @@ function load(){
       c.memo = '아미아나 머드스파·카사스파·그랜드스파 3곳 3인 합계';
     }
     if(c.memo && c.memo.indexOf('Tyni') >= 0) c.memo = c.memo.split('Tyni').join('카사스파');
+  }
+  /* 2/15 HENRI 젤라또가 식당 목록에 더해져 식비 범위 문구만 새 값으로 */
+  if(c && c.id === 'c-food' && c.memo && (c.memo.indexOf('49~56만') >= 0 || c.memo.indexOf('50~57만') >= 0)){
+    c.memo = '아미아나 100만 동 크레딧 차감 후 · 51~58만';
   } });
   /* 체크 항목 id 변경분(tyni → casa)을 옮겨 준다 */
   if(d.checks && d.checks.tyni !== undefined){ if(d.checks.casa === undefined && d.checks.tyni) d.checks.casa = d.checks.tyni; delete d.checks.tyni; }
